@@ -35,7 +35,7 @@ The repository follows the [Documentation Rules](https://github.com/naserhussein
 
 - [Problem landscape and evidence](documentation/modules/Problem%20landscape%20and%20evidence.md) — source-grounded Syria education and support context, actor landscape, constraints, and evidence limits.
 - [Training and qualification framework](documentation/modules/Training%20and%20qualification%20framework.md) — trainer suitability, certification boundaries, Syrian coordination, safeguarding, data protection, and quality controls.
-- [Funding research](documentation/modules/Funding%20research.md) — dated funding and support snapshot that must be re-verified before any contact or application.
+- [Funding research](documentation/modules/Funding%20research.md) — dated funding snapshot and the German project-carrier route reviewed and parked on 15 August 2026; live re-verification is required before any contact or application.
 
 ### Handover and archive
 
@@ -43,7 +43,7 @@ The handover folder is reserved for a later attributable transfer or acceptance 
 
 ### Published summary
 
-- [Namaa Project Summary](output/pdf/Namaa%20Project%20Summary.pdf) — dated snapshot as at 2 August 2026 based on Project Dossier 0.4. Project Dossier 0.5 is the authoritative current source where the snapshot differs.
+- [Namaa Project Summary](output/pdf/Namaa%20Project%20Summary.pdf) — dated snapshot as at 2 August 2026 based on Project Dossier 0.4. Project Dossier 0.6 is the authoritative current source where the snapshot differs.
 
 ## Repository structure
 

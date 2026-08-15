@@ -1,20 +1,55 @@
 # Namaa Funding Research
 
 - **Document status:** Draft
-- **Version:** 0.2
+- **Version:** 0.3
 - **Underlying research review date:** 21 July 2026
-- **English transfer date:** 1 August 2026; project-direction clarification added on 2 August 2026
-- **Current verification status:** Funding entries were not re-verified on 2 August 2026; only their relationship to the current Namaa concept was clarified
+- **English transfer date:** 1 August 2026; project-direction clarification added on 2 August 2026; German project-carrier route reviewed and parked on 15 August 2026
+- **Current verification status:** The underlying funding entries were not re-verified after 21 July 2026. The separate German project-carrier review used the linked official organisational sources on 15 August 2026; no organisation's willingness, current capacity, or suitability for Namaa has been confirmed.
 - **Responsible role:** Namaa project leadership
 - **Project phase:** Exploration. According to the concept draft, Namaa had not been approved, funded, validated, or implemented at the research review date.
 - **Original source:** [Namaa funding research in the YISA repository](https://github.com/naserhussein64-art/Youth-initiative-in-Syria-and-Abroad/blob/main/Projects/Exploration/Namaa/Namaa%20Funding%20Research.md)
 - **Research boundary:** Only programmes whose core information could be supported by official funding-institution sources were included. Where a required detail could not be established clearly from public information, it is marked explicitly as **Not verified**. Thematic alignment does not constitute a funding commitment.
 - **Re-verification requirement:** This document is an English transfer of the research snapshot dated 21 July 2026. It does not introduce new research or update the underlying findings. All time-sensitive details, including calls, deadlines, amounts, eligibility rules, country coverage, and transfer feasibility, must be re-verified before any application or expression of interest.
-- **Authoritative project decisions:** [Project Dossier 0.4](../core/Project%20dossier.md), especially DEC-010, DEC-011, DEC-014, DEC-015, and CHG-001. This module does not independently change those decisions.
+- **Authoritative project decisions:** [Project Dossier 0.6](../core/Project%20dossier.md), especially DEC-010, DEC-011, DEC-014, DEC-015, DEC-017, DEC-018, CHG-001, and CHG-003. This module does not independently change those decisions.
 
 Repository transfer does not mean that an opportunity is currently open, that YISA or Namaa is eligible, that a funder has been selected, that funding has been secured, or that the project or a pilot has been approved. The original research used Jaramana as a provisional example. Namaa currently has no approved implementation location; location-specific statements in this snapshot are historical research assumptions, not project decisions.
 
 Current project direction as of 2 August 2026: the broad educational need is considered sufficiently established for concept development. A new general-needs study, standalone local-validation exercise, or ranking of Namaa's retained target groups is not a prerequisite for the specialist phase. A selected programme or funder may still require evidence of programme-specific additional value, complementarity, feasibility, and local readiness. This clarification does not update or re-verify any funding deadline, amount, eligibility rule, or Syria coverage below.
+
+## Parked Route: German Nonprofit Project Carrier
+
+### Status and working model
+
+On 15 August 2026, Namaa leadership parked the explored route of working through an established German nonprofit association. The route is retained as an option and has not been rejected, selected, or authorised for outreach.
+
+The reviewed division of roles was:
+
+- **YISA:** project idea, visible contribution, and professional programme leadership;
+- **German nonprofit association:** funding applications, contracts, receipt and administration of funds, bookkeeping, and financial reporting.
+
+This division would not make the German association a passive account provider. As the applicant and contracting party, it would need real review, approval, control, and stop rights for its legal and compliance responsibilities, including budget use, safeguarding, procurement, transfers, and reporting. YISA's professional leadership and attribution would therefore need to be agreed alongside, not instead of, the carrier's legal accountability.
+
+The early **USD 10,000** whole-project figure is a deliberately broad planning estimate, not a final budget, funding request, spending authority, available resource, or funding commitment. It was intended to allow for programme personnel even where volunteer delivery is expected, short specialist or teacher assignments, local delivery and space contingencies, Syrian legal review, transport, materials, insurance, accessibility, transfer costs, and a reserve. Cost units, quantities, responsibility for each cost, exchange-rate treatment, and eligible expenditure remain to be developed and approved.
+
+### First-contact shortlist retained for possible reactivation
+
+| Order | Organisation or access route | Evidence-based reason for retaining it | Unresolved before any approach | Official sources |
+| --- | --- | --- | --- | --- |
+| 1 | Manzoul e.V., Berlin | Direct education and support experience connected with Syria and published experience with a GIZ-funded project make it the strongest initial fit for a small Namaa discussion. | Willingness to carry another initiative's project; current financial and administrative capacity; safeguarding, transfer, and contracting model; treatment of YISA's professional leadership and visibility. | [Organisation profile](https://www.manzoul.org/de/article/3); [imprint](https://www.manzoul.org/de/impressum); [2023 annual and financial report](https://manzoul.org/media/media/Doc_9-2_Annual_report_Financial_statements__2024_for_23.pdf) |
+| 2 | Back on Track e.V., Berlin | Strong education focus, transparent organisational records, and published experience obtaining foundation funding and forwarding funds to a partner for work with Syrian children. | Current ability and interest regarding activity inside Syria; exact carrier and control model; safeguarding and transfer route; acceptance of YISA's defined contribution. | [Transparency information](https://backontrackev.org/?page_id=9179); [2023 annual report](https://backontrackev.org/wp-content/uploads/2025/08/Jahresbereicht-BOT-2023fertig.pdf) |
+| 3 | Abjad Initiative für Bildung e.V., Berlin | The closest direct Syria-and-education fit among the reviewed Berlin associations, with published contact points in Berlin and Damascus. | No public project-carrier offer was identified; thematic overlap could affect programme ownership, distinct added value, leadership, and visibility; current administrative and safeguarding capacity requires verification. | [Contact information](https://abjadinitiative.org/contact-us/); [imprint](https://abjadinitiative.org/imprint/) |
+| Introduction route | Verband Deutsch-Syrischer Hilfsvereine e.V. (VDSH) | VDSH states that an initiative that is not yet registered as an association may seek membership and that it supports members with funding acquisition, project management, association management, and networking. It can therefore be a door opener to relevant member associations. | VDSH is not a confirmed carrier, funder, or guarantor of an introduction or cooperation. Admission is subject to its process and board decision. | [Membership and support information](https://verband-dsh.de/mitgliedschaft/) |
+
+[DOZ e.V.](https://www.doz.international/cooporation/) and [IMPACT – Civil Society Research and Development e.V.](https://www.impact-csrd.org/) remain possible second-wave organisations only if Namaa later considers a more formal consortium, due-diligence, or subgrant relationship. They were not assessed as likely passive project carriers. The BMZ platform [New Beginning for Syria](https://www.bmz.de/de/neuanfang-syrien/netzwerkportal-246946) remains a possible matching route, but it does not provide funding or project-carrier services. [WE AID gGmbH](https://www.we-aid.org/de/faq/) publicly offers fiscal hosting but falls outside the currently parked association model and would require a separate decision.
+
+### Boundary, restart trigger, and first questions
+
+- No organisation has been contacted, selected, asked to reserve capacity, or represented as a Namaa partner.
+- No grant, donation, contract, project account, application eligibility, Syria-transfer route, or carrier fee has been confirmed.
+- The current model does not select a separate Syrian partner. This does not establish that two parties will be sufficient: a later carrier, funder, bank, or legal review may require a registered Syrian entity or another approved local structure.
+- Reactivation requires an explicit Namaa leadership decision and a short partnership brief defining Namaa's selected programme direction, the non-binding USD 10,000 envelope, YISA's professional contribution, the carrier's legal authority, safeguarding boundaries, visibility, intellectual property, administration costs, and decision rights.
+- If reactivated after live re-verification, the retained direct-contact order is **Manzoul -> Back on Track -> Abjad**. A VDSH introduction may be sought before or alongside that order.
+- The first discussion must test willingness, legal and banking capacity for Syria, carrier fees, eligible funding routes, division of authority, safeguarding, procurement, transfer controls, reporting, branding, and exit conditions before any partnership recommendation is made.
 
 ## Starting Point: Namaa and YISA's Position at the Research Review Date
 
@@ -114,3 +149,4 @@ Before any expression of interest or application is submitted, the relevant prog
 | --- | --- | --- | --- |
 | 0.1 | 1 August 2026 | Transferred the official-source funding research snapshot dated 21 July 2026 into the Namaa repository in English. | Draft; funding entries not re-verified during transfer |
 | 0.2 | 2 August 2026 | Clarified the current concept-stage research boundary, removed Jaramana-specific validation as the general project sequence, and aligned health-content partner wording with the non-clinical scope. Funding facts were not re-verified. | Context update only; live re-verification still required before any contact or application |
+| 0.3 | 15 August 2026 | Recorded the non-binding USD 10,000 planning estimate, the reviewed division between YISA's professional leadership and a German association's legal and financial responsibility, the first-contact shortlist, and the decision to park this route. | Route parked; no organisation contacted or selected and no funding, carrier capacity, eligibility, or transfer route confirmed |

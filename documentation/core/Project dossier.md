@@ -7,14 +7,14 @@
 | Project | Namaa |
 | Related starting record | [Project start](../start/Project%20start.md) |
 | Document status | Approved working and specialist-handover baseline |
-| Version | 0.5 |
+| Version | 0.6 |
 | Responsible role | Namaa project leadership |
 | Created | 1 August 2026 |
-| Last updated | 3 August 2026 |
-| Approval record | Version 0.3 was accepted by Namaa project leadership on 1 August 2026. The concept clarifications in CHG-001 and the provisional Quality Requirements review basis were confirmed on 2 August 2026. Fadi Houli's designation as programme manager and the delegation recorded in DEC-016 and CHG-002 were confirmed by Namaa project leadership on 3 August 2026. |
+| Last updated | 15 August 2026 |
+| Approval record | Version 0.3 was accepted by Namaa project leadership on 1 August 2026. The concept clarifications in CHG-001 and the provisional Quality Requirements review basis were confirmed on 2 August 2026. Fadi Houli's designation as programme manager and the delegation recorded in DEC-016 and CHG-002 were confirmed by Namaa project leadership on 3 August 2026. The non-binding cost orientation and parking of the German project-carrier route in DEC-017, DEC-018, and CHG-003 were confirmed by Namaa project leadership on 15 August 2026. |
 | Approval boundary | This approval does not authorise training, child contact, a pilot, implementation, a funding commitment, or public launch. |
-| Review status | Working and specialist-handover baseline approved; the three Quality Requirements frameworks are provisionally accepted for detailed specialist review; structural check passed on 3 August 2026 for ten Markdown files and 76 local links; no final specialist, governing-body policy, legal, regulatory, ethics, programme, training, pilot, or implementation approval |
-| Source horizon | Evidence and funding sources reviewed during July 2026; training, quality, safeguarding, and MEL sources reviewed on 1 August 2026 |
+| Review status | Working and specialist-handover baseline approved; the three Quality Requirements frameworks are provisionally accepted for detailed specialist review; structural check passed on 15 August 2026 for ten Markdown files and 76 local links; no final specialist, governing-body policy, legal, regulatory, ethics, programme, training, pilot, or implementation approval |
+| Source horizon | Evidence and funding sources reviewed during July 2026; training, quality, safeguarding, and MEL standards reviewed on 1 August 2026; illustrative child-programme measurement examples and official sources for the German project-carrier route reviewed on 15 August 2026 |
 | Access | Public repository; only the approved public role designation is recorded. Personal competence evidence, contact details, employment or education records, conflict declarations, and confidential material belong in a restricted system. |
 | Documentation profile | Controlled |
 | Profile reason | The concept concerns children, disability inclusion, health information, safeguarding, possible personal data and AI, cross-border delivery, and external funding. |
@@ -34,7 +34,7 @@ This dossier is the authoritative current consolidation and approved working and
 | Organisation-wide child safeguarding policy proposed for YISA | [Child safeguarding policy](../Quality%20Requirements/Child%20safeguarding%20policy.md) | Provisionally accepted working and specialist-review basis; not adopted by the YISA governing body and no local reporting or referral annex exists |
 | Monitoring, evaluation, ethical evidence, and claims | [Monitoring, evaluation and learning framework](../Quality%20Requirements/Monitoring%20evaluation%20and%20learning%20framework.md) | Provisionally accepted working and specialist-review basis; no programme-specific indicators, tools, targets, ethics route, data plan, or pilot evidence |
 | Programme-development tasks for the specialist group | [Specialist team handover tasks](../Quality%20Requirements/Specialist%20team%20handover%20tasks.md) | Current provisional work package; Fadi Houli is designated as programme manager, while programme-specific team composition, competence coverage, formal role allocation, and assignment remain to be documented |
-| Funding and support pathways | [Funding research](../modules/Funding%20research.md) | Snapshot dated 21 July 2026; live re-verification required |
+| Funding and support pathways | [Funding research](../modules/Funding%20research.md) | Funding snapshot dated 21 July 2026 plus a German project-carrier route reviewed and parked on 15 August 2026; live re-verification required before contact or application |
 | Initial concept source | [First Namaa concept draft in the YISA repository](https://github.com/naserhussein64-art/Youth-initiative-in-Syria-and-Abroad/blob/main/Projects/Exploration/Namaa/Namaa%20Project%20Concept%20Draft.md) | Historical source only; this dossier controls where the documents differ |
 
 ## 2. Short orientation
@@ -212,7 +212,7 @@ The detailed currently available training-related analysis is maintained in [Tra
 
 ## 12. Material decisions
 
-The deciding role for DEC-001 through DEC-016 is **Namaa project leadership**. The original dates of DEC-001 through DEC-008 were not separately recorded; those rows were consolidated on 1 August 2026 without inventing historical decision dates. DEC-009 was expressly confirmed on 1 August 2026. DEC-010 through DEC-015 were confirmed on 2 August 2026. DEC-016 was confirmed on 3 August 2026.
+The deciding role for DEC-001 through DEC-018 is **Namaa project leadership**. The original dates of DEC-001 through DEC-008 were not separately recorded; those rows were consolidated on 1 August 2026 without inventing historical decision dates. DEC-009 was expressly confirmed on 1 August 2026. DEC-010 through DEC-015 were confirmed on 2 August 2026. DEC-016 was confirmed on 3 August 2026. DEC-017 and DEC-018 were confirmed on 15 August 2026.
 
 | ID | Question and considered direction | Decision | Reason and boundary | Status |
 | --- | --- | --- | --- | --- |
@@ -232,6 +232,8 @@ The deciding role for DEC-001 through DEC-016 is **Namaa project leadership**. T
 | DEC-014 | What is the boundary of Namaa's health and puberty content? | Limit it to simple, accurate, age-appropriate, non-clinical education and support about health, bodies, development, and puberty. | Namaa does not provide diagnosis, treatment, therapy, psychotherapy, disease management, or individual medical advice. The specialist team determines proportionate content competence and review. | Decided on 2 August 2026 |
 | DEC-015 | What is the status of the Programme Quality, Child Safeguarding, and MEL frameworks? | Accept them as provisional working and detailed specialist-review bases. | The decision prevents the specialist team from having to recreate the concept-level safeguards. It is not final specialist approval, formal governing-body adoption of the child policy, legal clearance, or authorisation for training, child contact, a pilot, or implementation. | Decided on 2 August 2026 |
 | DEC-016 | Who will manage the specialist-development phase and organise the remaining team work? | Designate Fadi Houli as Namaa programme manager. He coordinates the remaining team setup, role and competence mapping, availability and conflict clarification, assignment preparation, and the specialist workstream. He is also intended to contribute later to training Syrian teachers or facilitators. | Namaa leadership delegates professional team organisation because detailed team decisions require appropriate professional coordination. Leadership retains scope, governance, safeguarding-policy, partner, funding, gate, pilot, child-contact, and public-claim decisions. Fadi's own trainer role requires programme-specific competence evidence and review by the other required roles; no current training or child-contact authorisation results. No external employer or organisation is represented as participating in or endorsing Namaa through this decision. | Decided on 3 August 2026 |
+| DEC-017 | What cost figure should be used for early financing orientation before a programme-specific budget exists? | Use USD 10,000 as a deliberately broad whole-project planning estimate. | The estimate allows orientation across possible personnel, local delivery, legal review, materials, transport, insurance, accessibility, transfer, and reserve costs. It is not a final budget, budget ceiling, funding request, spending authority, available resource, or commitment. Detailed quantities, rates, eligibility, ownership, and currency treatment remain open. | Decided on 15 August 2026 |
+| DEC-018 | Should Namaa now pursue the explored route in which YISA provides the project idea and professional leadership while an established German nonprofit association assumes funding, contracts, and accounting? | Retain the model and researched shortlist but park the route. Do not begin outreach on the basis of this decision. | Research identified a plausible first-contact order and the necessary division between YISA's professional contribution and the carrier's real legal and compliance authority. Namaa will continue planning without selecting a carrier, transferring the project, or implying organisational consent. Reactivation requires a separate leadership decision and live verification. | Decided on 15 August 2026; parked, not rejected |
 
 ## 13. Evidence, assumptions, and external dependencies
 
@@ -312,7 +314,11 @@ Creating these materials does not authorise delivery. A later, clearly defined g
 
 ## 17. Funding position
 
-The existing [funding research](../modules/Funding%20research.md) is a dated research snapshot, not a funding strategy, current eligibility confirmation, selected funder, or application decision. Programme availability, deadlines, amounts, partner rules, Syria coverage, and transfer feasibility must be checked again after the first programme scope is selected and before any contact or application.
+The existing [funding research](../modules/Funding%20research.md) contains a dated funding snapshot and a separately documented German project-carrier review. Neither is a selected funding strategy, current eligibility confirmation, partnership, or application decision.
+
+USD 10,000 is retained only as a broad early whole-project planning estimate. No detailed budget, funding source, own contribution, available funds, carrier fee, eligible-cost assessment, transfer route, or spending authority exists.
+
+The explored model under which YISA would retain the project idea and professional programme leadership while an established German nonprofit association would assume funding applications, contracts, receipt and administration of funds, bookkeeping, and reporting is **parked**. The research retains Manzoul e.V., Back on Track e.V., and Abjad Initiative für Bildung e.V. as a possible first-contact sequence, with VDSH as a possible introduction route. No organisation has been contacted, selected, or confirmed as willing or capable. If the route is reactivated, the carrier must have genuine legal, safeguarding, financial, procurement, transfer, reporting, approval, and stop authority rather than merely lending its charitable status. Programme availability, organisational status, Syria capacity, partner requirements, fees, deadlines, amounts, and transfer feasibility must be checked again before any contact or application.
 
 ## 18. Current next steps and stop conditions
 
@@ -321,11 +327,12 @@ The existing [funding research](../modules/Funding%20research.md) is a dated res
 1. **Completed on 1 August 2026:** Namaa project leadership accepted version 0.3 as the working and specialist-handover baseline.
 2. **Completed on 2 August 2026:** the current general desk-research round was closed for concept development, the long-term vision and programme boundaries were clarified, and the three Quality Requirements frameworks were provisionally accepted for detailed specialist review.
 3. **Completed on 3 August 2026:** Fadi Houli was designated as programme manager for the specialist-development phase, with responsibility for coordinating the remaining team setup and specialist workstream. His intended later training contribution was recorded without authorising training.
-4. Fadi Houli coordinates documentation of the existing group's composition, formal roles, programme-specific competence coverage, availability, conflicts, assignment acceptance, and any missing specialist input.
-5. Ask the specialist team to recommend one bounded first programme using the working criteria: a material learning or support need, meaningful additional value, safe and professionally responsible delivery, inclusive and practical design, and a measurable short-term learning or support outcome. The general need does not require revalidation or subgroup ranking.
-6. Namaa project leadership records the selected first programme, requests revision, defers, or stops.
-7. Ask the specialist team to develop the selected programme and prepare the defined return package.
-8. Review the resulting programme before any training, implementation, technology, pilot, or funding decision.
+4. **Completed on 15 August 2026:** USD 10,000 was recorded as a non-binding early planning estimate; the German project-carrier route and first-contact shortlist were documented and parked without outreach or partner selection.
+5. Fadi Houli coordinates documentation of the existing group's composition, formal roles, programme-specific competence coverage, availability, conflicts, assignment acceptance, and any missing specialist input.
+6. Ask the specialist team to recommend one bounded first programme using the working criteria: a material learning or support need, meaningful additional value, safe and professionally responsible delivery, inclusive and practical design, and a measurable short-term learning or support outcome. The general need does not require revalidation or subgroup ranking.
+7. Namaa project leadership records the selected first programme, requests revision, defers, or stops.
+8. Ask the specialist team to develop the selected programme and prepare the defined return package.
+9. Review the resulting programme before any training, implementation, technology, pilot, funding, or project-carrier reactivation decision.
 
 ### Stop or defer if
 
@@ -347,18 +354,19 @@ The existing [funding research](../modules/Funding%20research.md) is a dated res
 - an identified initial specialist group and Fadi Houli designated as programme manager for the specialist-development phase, with the remaining controlled team-role, competence, availability, conflict, and assignment records still pending;
 - candidate programme domains and binding quality boundaries;
 - a completed desk-research synthesis for the current concept decision, a training framework, a dated funding snapshot, and provisionally accepted quality, child-safeguarding, and MEL review frameworks grounded in international standards;
+- a non-binding USD 10,000 early planning estimate and a documented, parked German project-carrier route with a retained first-contact shortlist;
 - an accepted next-step sequence and a defined but unassigned specialist task and return package.
 
 ### Not achieved or not approved
 
 - no final curriculum or specialist-approved programme;
-- no selected first programme, precise participant frame, city, cohort, partner, or funder;
+- no selected first programme, precise participant frame, city, cohort, project carrier, implementation partner, or funder, and no carrier outreach;
 - no completed formal assignment, competence mapping, or attributable specialist review record for the identified group;
 - no verified local permissions or implementation framework;
 - no governing-body adoption of the child-safeguarding policy and no completed safeguarding or referral system for a selected setting;
 - no appointed safeguarding, MEL, ethics, or data owners and no programme-specific quality-gate approval;
 - no software, training cohort, pilot, child-facing activity, or evaluation;
-- no current funding eligibility confirmation, application, award, or budget;
+- no current funding eligibility confirmation, application, award, detailed budget, available project funds, own-financing commitment, or approved transfer route;
 - no professional, legal, data-protection, operational, pilot, or public-launch approval.
 
 ## 20. Change history
@@ -370,6 +378,7 @@ The existing [funding research](../modules/Funding%20research.md) is a dated res
 | 0.3 | 1 August 2026 | Grouped the three framework documents under Quality Requirements, added a bounded specialist-team task and return package, aligned the option-analysis sequence, and recorded the leadership decision. | Accepted as working and specialist-handover baseline; not a programme or implementation approval |
 | 0.4 / CHG-001 | 2 August 2026 | Recorded the confirmed long-term vision, current research boundary, Arabic-default language, identified specialist group, programme-management model, non-clinical health and puberty scope, provisional Quality Requirements review basis, and revised handover sequence. | Accepted update to the working and specialist-handover baseline; detailed specialist review remains required; no training, child-contact, pilot, implementation, funding, or public-launch approval |
 | 0.5 / CHG-002 | 3 August 2026 | Designated Fadi Houli as programme manager, delegated coordination of the remaining team setup and specialist workstream, and recorded his intended later training contribution with the applicable authorisation boundary. | Accepted role update; team mapping and assignment remain incomplete; no training, child-contact, pilot, implementation, funding, or public-launch approval |
+| 0.6 / CHG-003 | 15 August 2026 | Recorded the non-binding USD 10,000 cost orientation, the reviewed German project-carrier model and shortlist, and the decision to park that route before continuing project planning. | Accepted planning-status update; no carrier selected or contacted and no budget, funding, transfer, contract, pilot, or implementation approval |
 
 ### CHG-001 — Post-baseline concept clarification
 
@@ -399,3 +408,18 @@ The existing [funding research](../modules/Funding%20research.md) is a dated res
 - **Outcome:** The programme-manager role is designated. The remaining team composition, competence coverage, availability, conflicts, assignment acceptance, first-programme recommendation, and all later gate decisions remain outstanding.
 - **Affected baselines:** Project Dossier 0.4 is superseded by 0.5. Specialist Team Handover Tasks 0.2 is aligned through version 0.3, Programme Quality Framework 0.2 through version 0.3, and Training and Qualification Framework 0.4 through version 0.5.
 - **Required later review:** Restricted appointment and competence records; specialist-team assignment acceptance; ST-01; programme-specific review at NQ-G1; named-trainer review at NQ-G2a; and all applicable organisational, legal, safeguarding, data, and local-readiness checks.
+
+### CHG-003 — Cost orientation and parking of the German project-carrier route
+
+- **Trigger:** Namaa leadership wanted the financing-path research preserved before continuing planning through another workstream.
+- **Reason:** The explored model produced a usable first-contact shortlist and clarified the necessary division of responsibilities, but YISA has chosen not to select or approach a carrier at this stage and must not imply that another organisation has accepted the project.
+- **Scope impact:** USD 10,000 is recorded as an early whole-project planning estimate. The route in which YISA contributes the project idea and professional leadership while an established German nonprofit association handles funding applications, contracts, funds, bookkeeping, and reporting is retained but parked. No programme, location, cohort, carrier, implementation partner, or funding route is selected.
+- **Governance and identity impact:** YISA's intended professional leadership and visible contribution remain part of the model. Any future carrier must still exercise real authority over its own legal, financial, safeguarding, procurement, transfer, and reporting responsibilities. The model may not be used to borrow charitable status or bypass the carrier's accountability.
+- **Risk and safeguarding impact:** Parking avoids premature outreach and unsupported partnership claims. It does not resolve child safeguarding, local reporting and referral routes, due diligence, Syria permissions, sanctions, banking, transfer, procurement, insurance, security, or conflict-of-interest requirements.
+- **Resource, cost, and schedule impact:** The USD 10,000 figure is not a detailed budget, ceiling, funding request, available resource, own-financing decision, or spending authority. No carrier fee, exchange rate, eligible cost, quantity, schedule, or cost owner is approved.
+- **Law, contract, and funding impact:** No legal advice, charitable-status confirmation, funding eligibility, application, contract, bank account, project account, donation, grant, transfer, or partner commitment results. A two-party model is not guaranteed to be sufficient; a future funder, carrier, bank, or legal review may require a registered Syrian entity or another approved local structure.
+- **Evidence impact:** Official public sources support the retained organisational shortlist and access routes only at a preliminary level. They do not establish willingness to act as carrier, current capacity, fit with Namaa, or acceptance of YISA's leadership and visibility. Every material fact must be refreshed before outreach.
+- **Decision authority and date:** Namaa project leadership, 15 August 2026.
+- **Outcome:** The route is documented and parked, not rejected. No contact is authorised. If deliberately reactivated after live re-verification, the retained direct sequence is Manzoul e.V., Back on Track e.V., and Abjad Initiative für Bildung e.V.; VDSH may be used as an introduction route.
+- **Affected baselines:** Project Dossier 0.5 is superseded by 0.6. Funding Research 0.2 is superseded by 0.3.
+- **Required later review:** Explicit leadership reactivation; a short partnership brief; current verification of each organisation and funding route; legal, tax, banking, Syria-transfer, safeguarding, procurement, reporting, fee, branding, intellectual-property, and decision-right review; documented partner recommendation before any commitment.
