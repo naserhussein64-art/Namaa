@@ -6,12 +6,13 @@
 | --- | --- |
 | Project | Namaa |
 | Document status | Provisionally accepted by Namaa leadership as a working and specialist-review basis; detailed specialist, safeguarding, ethics, and data-protection review pending |
-| Version | 0.2 |
+| Version | 0.3 |
 | Responsible role | Namaa project leadership |
 | Technical owner | MEL Lead — not appointed |
 | Created | 1 August 2026 |
 | Provisional acceptance | Namaa project leadership, 2 August 2026 |
 | Standards review date | 1 August 2026 |
+| Illustrative examples review date | 15 August 2026 |
 | Related concept | [Project dossier](../core/Project%20dossier.md) |
 | Authoritative decision record | [Project Dossier 0.4](../core/Project%20dossier.md), DEC-010 through DEC-015 and CHG-001 |
 | Related quality gates | [Programme Quality Framework](Programme%20quality%20framework.md) |
@@ -70,6 +71,19 @@ The OECD-DAC criteria should be applied according to the pilot's maturity and ev
 | Sustainability | What conditions would be needed to maintain delivery, capability, access, and benefits? | Endline data cannot establish that benefits will last. |
 
 Relevance, coherence, effectiveness, and feasibility or efficiency are the main pilot lenses. Sustainability should be treated as a conditions analysis. Impact should be used to identify early signals and unintended effects, not to manufacture a causal claim.
+
+### 5.1 Illustrative external programme measurement examples
+
+Namaa cannot yet define an exact child-level outcome, instrument, baseline, target, threshold, or follow-up period because the first programme, target group, learning or support offer, intended competence, cohort, and delivery model have not been selected. The examples below illustrate different ways in which other child programmes linked a defined offer to a measurable result. They do not select or endorse a Namaa programme, transfer an effect to Syria, validate an instrument for Namaa, establish a target or benchmark, or authorise child-related evidence activity.
+
+| External example | Defined child-level result | How the result was measured and reported | Transfer limit for Namaa |
+| --- | --- | --- | --- |
+| [Pratham Teaching at the Right Level and Learning Camps](https://www.povertyactionlab.org/case-study/teaching-right-level-improve-learning), India | Children in primary grades with weak foundational skills move through defined Hindi reading and mathematics competence levels. | Simple individual assessments classified reading and arithmetic levels before, during, and after instruction; randomized evaluations compared programme and control schools. The Uttar Pradesh Learning Camps doubled the share of children able to read a paragraph or story. | The evidence concerns a structured model with level-based grouping, clear goals, mentoring, and implementation support. Materials or training alone did not reproduce the result, and the cited evaluation does not establish long-term retention. |
+| [Can’t Wait to Learn](https://doi.org/10.1080/19439342.2020.1829000), Sudan | Previously out-of-school children aged 7–9 improve defined Arabic literacy and mathematics competencies; psychosocial outcomes were examined separately. | Trained assessors used standardized measures before and six months after delivery, with a quasi-experimental comparison to the state alternative-learning programme and complementary qualitative inquiry. Arabic and mathematics gains were larger in the programme group; some psychosocial findings were positive, while hope did not differ and the self-esteem measure had weaknesses. | Villages were not randomly assigned, so context and starting differences may explain part of the observed difference. The study does not establish long-term retention or show that a digital method will work in another setting. |
+| [Ahlan Simsim television programme evaluation](https://sesameworkshop.org/wp-content/uploads/2023/05/SW23_ISI_NYU_Mass_Media_Brief-051523.pdf), Jordan | Children aged 5–6 strengthen specific emotion vocabulary, situation-based emotion recognition, and selected emotion-regulation strategies. | A cluster-randomized study compared 216 public pre-primary classrooms. Direct child tasks used facial-expression illustrations, social vignettes, and open responses, supplemented by caregiver and implementation data. Some emotion-labelling and situation outcomes and the breathing strategy improved; other regulation strategies, general milestones, and reported behaviour problems did not. | The sample was predominantly Jordanian, and direct child assessment was unavailable at baseline. The findings are specific to the selected short-term skills and do not establish effects for Syrian children or long-term wellbeing. |
+| [Jamaica early childhood stimulation intervention](https://pmc.ncbi.nlm.nih.gov/articles/PMC4574862/) | A two-year caregiver-and-child stimulation intervention for disadvantaged toddlers sought to strengthen cognitive and psychosocial development, with later education and economic outcomes treated as long-term hypotheses. | Children were randomly assigned to intervention conditions, and participants were followed into adulthood. A follow-up about 20 years later compared education and earnings and reported higher adult earnings among the stimulation group. | This was a small, historical study with a highly specific age group and participant profile, and long follow-up introduces attrition and interpretation risks. It illustrates how a durable “trace” can be investigated; it is not a target, forecast, or design template for Namaa. |
+
+Across the examples, the central pattern is not the use of one universal indicator. Each programme first defined the intended child-level change, selected a method tied to that change, documented implementation and participant flow, and stated what the evidence did not show. For Namaa, one primary proximal child outcome should be selected only after the first programme and target group are selected. Any later “trace” should be a justified retention, application, education-connection, or other follow-up hypothesis with a proportionate measurement and permission plan; it must not be inferred from attendance, completion, satisfaction, photographs, or an endline result alone.
 
 ## 6. Working theory of change
 
@@ -372,3 +386,4 @@ The OECD impact criterion asks what significant difference an intervention makes
 | --- | --- | --- | --- |
 | 0.1 | 1 August 2026 | Initial MEL framework grounded in current education, evaluation, ethical evidence, humanitarian accountability, child-rights, and disability-inclusion standards | Draft for Namaa leadership and specialist review |
 | 0.2 | 2 August 2026 | Recorded provisional leadership acceptance and aligned the long-term aspiration and Arabic-default learning-language rule with Project Dossier 0.4 while retaining strict limits on pilot and impact claims. | Provisionally accepted working and specialist-review basis; no pilot, evidence, or impact approval |
+| 0.3 | 15 August 2026 | Clarified why exact Namaa outcomes and targets depend on the selected target group and learning or support offer, and added four bounded external examples of child-level outcome and long-term follow-up measurement. | Working documentation update; the examples are not a Namaa programme selection, target, benchmark, instrument approval, or impact claim |
