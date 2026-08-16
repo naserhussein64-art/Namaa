@@ -43,7 +43,7 @@ The handover folder is reserved for a later attributable transfer or acceptance 
 
 ### Published summary
 
-- [Namaa Project Summary](output/pdf/Namaa%20Project%20Summary.pdf) — dated snapshot as at 2 August 2026 based on Project Dossier 0.4. Project Dossier 0.6 is the authoritative current source where the snapshot differs.
+- [Namaa Project Summary](output/pdf/Namaa%20Project%20Summary.pdf) — dated snapshot as at 2 August 2026 based on Project Dossier 0.4. Project Dossier 0.7 is the authoritative current source where the snapshot differs.
 
 ## Repository structure
 
@@ -70,7 +70,7 @@ Namaa/
 
 ## Current project boundary
 
-Namaa is not tied to Jaramana or another selected city. Jaramana was an early example only. The current workstream is concept maturity and specialist preparation, not a standalone local-validation exercise or a designed pilot.
+Namaa is not tied to Jaramana or another selected city. Jaramana was an early example only. The current workstream is concept maturity and specialist preparation, not a standalone local-validation exercise. A flexible general future-pilot framework is recorded, but no first programme, target group, place, detailed budget, funding, or pilot has been selected, designed, or authorised.
 
 The retained development chain is:
 

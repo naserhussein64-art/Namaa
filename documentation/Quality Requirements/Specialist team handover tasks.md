@@ -5,33 +5,35 @@
 | Field | Entry |
 | --- | --- |
 | Project | Namaa |
-| Document status | Provisionally accepted working package; programme manager designated and formal specialist-team assignment pending |
-| Version | 0.3 |
-| Responsible role | Namaa project leadership |
+| Document status | Provisionally accepted working package; programme manager and flexible future-pilot direction recorded; formal specialist-team assignment pending |
+| Version | 0.4 |
+| Responsible role | Naser, Namaa project leadership |
 | Intended recipient | Identified initial specialist group; programme-specific competence coverage and formal role allocation pending |
 | Created | 1 August 2026 |
 | Related concept | [Project dossier](../core/Project%20dossier.md) |
-| Authoritative decision record | [Project Dossier 0.5](../core/Project%20dossier.md), DEC-009, DEC-011 through DEC-016, CHG-001, and CHG-002 |
+| Authoritative decision record | [Project Dossier 0.7](../core/Project%20dossier.md), DEC-009, DEC-011 through DEC-016, DEC-019 through DEC-021, CHG-001, CHG-002, and CHG-004 |
 | Related quality gates | [Programme Quality Framework](Programme%20quality%20framework.md) |
 | Related safeguards | [YISA Child Safeguarding Policy for Namaa](Child%20safeguarding%20policy.md) |
 | Related evidence framework | [Monitoring, Evaluation and Learning Framework](Monitoring%20evaluation%20and%20learning%20framework.md) |
-| Current boundary | Fadi Houli is designated as programme manager for the specialist-development phase and coordinates the remaining team setup and specialist workstream. The initial group's composition, role allocation, competence evidence, availability, conflicts, and formal assignment have not yet been documented. Fadi's intended later training contribution remains subject to programme-specific review and NQ-G2a. No first programme has been approved, and this document does not authorise contact with children, training, data collection, or delivery. |
+| Current boundary | Fadi Houli is designated as programme manager for the specialist-development phase and coordinates the remaining team setup and specialist workstream. A flexible future-pilot direction is recorded, but the initial group's composition, role allocation, competence evidence, availability, conflicts, and formal assignment have not yet been documented. Fadi's intended later training contribution remains subject to programme-specific review and NQ-G2a. No first programme has been approved, and this document does not authorise contact with children, training, data collection, or delivery. |
 
 ## 2. Purpose
 
 This document converts the remaining professional programme-development questions into a bounded task for the identified initial specialist group. The team will not be asked to validate whether children in Syria generally need support, conduct a standalone local-validation exercise, or rank the retained target groups by social importance. Its first task is to translate Namaa's broad vision into one coherent first-programme recommendation and define only the participant frame needed for safe, inclusive, and measurable design. After a documented Namaa leadership selection, it will turn that programme question into an evidence-informed, inclusive, safe, teachable, and measurable programme package.
 
-The team owns professional recommendations within its competence. Namaa project leadership retains scope, appointment, resources, gate decisions, organisational policy, legal coordination, partner selection, and public claims.
+The team owns professional recommendations within its competence. Naser, as Namaa project leadership, retains scope, appointment, resources, gate decisions, organisational policy, legal coordination, partner selection, and public claims. Once a programme baseline has been approved, Fadi may approve controlled professional changes after obtaining the specialist input required by the affected content. This authority does not replace the initial collective recommendation, NQ-G1, his own suitability review, or any required independent, safeguarding, legal, local, or organisational decision.
 
 Namaa's long-term direction is to make safe additional learning and support opportunities accessible over time to as many children in need in Syria as responsible capacity allows. Its intended strategic contribution is to connect knowledge, professional experience, and suitable technologies available in Germany, including Syrian-diaspora experience, with specialist development and local delivery in Syria. This is an aspiration and contribution model, not a current reach or impact claim.
+
+The intended first pilot should test both reliable, safe, adequate-quality delivery of one bounded offer and measurable improvement in one pre-defined child-level knowledge, skill, or competence. The working orientation is approximately ten weeks, 40 sessions and 60 delivery hours for the whole programme, and approximately 35 children. These values are adjustable planning inputs, not requirements or approval; the team must recommend and justify the exact programme-specific duration, session pattern, hours, and participant frame.
 
 ## 3. Information Namaa leadership must provide before assignment
 
 The assignment should not begin until Namaa project leadership provides:
 
 1. the retained target-group frame and candidate programme domains, including the decision that no advance ranking of the retained groups is required;
-2. the criteria and constraints against which the team should develop and compare possible first-programme options;
-3. known delivery assumptions, while allowing the exact location and operating setting to remain open during the initial programme recommendation where they are not yet decision-relevant;
+2. the confirmed selection criteria and flexible future-pilot planning values against which the team should develop and compare possible first-programme options;
+3. known delivery assumptions, while allowing the exact size, location, and operating setting to remain open during the initial programme recommendation where they are not yet decision-relevant;
 4. the permitted and prohibited scope, including professional, safeguarding, data, and AI boundaries;
 5. Fadi Houli as the designated Namaa programme manager and organisational interface, together with the remaining named decision and review roles, available time and resources, and a realistic development horizon;
 6. the current project dossier, evidence module, training framework, and Quality Requirements documents; and
@@ -64,11 +66,11 @@ The team must develop and, where useful, compare credible first-programme option
 
 The working selection criteria are:
 
-1. the programme addresses a material learning or support need within Namaa's retained problem and target-group frame;
-2. it offers meaningful additional value alongside existing services and makes responsible use of Namaa's specialist, diaspora, or technology capabilities;
+1. the programme addresses a clear material learning or support need for a defined group of children within Namaa's retained frame;
+2. it pursues one narrow, measurable short-term learning or developmental goal;
 3. it can be delivered safely and within clear professional boundaries;
-4. it can be designed inclusively and implemented practically; and
-5. it can define a measurable short-term learning or support outcome.
+4. it complements existing offers and makes responsible use of Namaa's specialist, diaspora, or technology capabilities; and
+5. it can be designed inclusively and implemented practically within a proportionate pilot frame.
 
 The general problem relevance, strategic contribution, and concept-level safety boundary are sufficiently defined for handover. The team must still make the programme-specific additional value, inclusive and practical design, and short-term outcome concrete. It must distinguish evidence from assumptions and explain how the proposal would complement rather than replace schools, health professionals, protection services, or existing providers.
 
@@ -76,7 +78,7 @@ The team must submit a short recommendation with its rationale, prerequisites, a
 
 ### ST-02 — Develop the programme model
 
-The team must define the programme purpose, theory of change, intended proximal outcomes, content scope, exclusions, sequence, duration, delivery format, group assumptions, and conditions under which the design would not be suitable. Longer-term life outcomes may remain aspirations but must not be presented as effects of an early pilot.
+The team must define the programme purpose, theory of change, intended proximal outcomes, content scope, exclusions, sequence, exact duration, number and length of sessions, total delivery hours, delivery format, participant-number assumptions, and conditions under which the design would not be suitable. It must explain any material difference from the flexible orientation of approximately ten weeks, 40 sessions, 60 whole-programme hours, and 35 children. Longer-term life outcomes may remain aspirations but must not be presented as effects of an early pilot.
 
 ### ST-03 — Develop and approve the learning content
 
@@ -131,9 +133,10 @@ The specialist team should return one coherent package containing at least:
 11. facilitator-training, practice, assessment, supervision, and refresher package;
 12. programme-specific MEL matrix, instruments, decision rules, and evidence limits;
 13. technology and AI assessment, including the non-AI alternative;
-14. implementation assumptions, resource needs, dependencies, and contingency requirements;
-15. consolidated risk register and unresolved questions for Namaa leadership; and
-16. a signed or otherwise attributable review record identifying what each specialist approved, conditionally approved, or did not approve.
+14. implementation assumptions, recommended pilot duration, session pattern, whole-programme hours and participant frame, resource needs, dependencies, contingency requirements, and rationale for material differences from the planning orientation;
+15. consolidated risk register and unresolved questions for Namaa leadership;
+16. a simple weekly implementation and professional-review format; and
+17. a signed or otherwise attributable review record identifying what each specialist approved, conditionally approved, or did not approve.
 
 ## 7. Matters not assigned solely to the specialist team
 
@@ -163,6 +166,7 @@ Namaa project leadership decides whether the package passes NQ-G1. Passing NQ-G1
 - First programme domain and question: **Not selected**.
 - Initial specialist group: **Exists; formal composition, role allocation, competence evidence, availability, conflicts, and assignment not yet documented**.
 - Namaa programme manager: **Fadi Houli designated for the specialist-development phase; coordinates the remaining team setup and specialist workstream**.
+- General first-pilot purpose and indicative scale: **Confirmed as a flexible planning direction; the specialist team must recommend the exact programme-specific design and may justify changes**.
 - Intended additional role of the programme manager: **Future participation in training Syrian teachers or facilitators is planned but not authorised; programme-specific competence evidence, independent required review, safeguarding suitability, and NQ-G2a remain required**.
 - Accountable subject lead: **Not appointed**.
 - Arabic and Syrian contextual review roles: **Not appointed**.
@@ -178,3 +182,4 @@ Namaa project leadership decides whether the package passes NQ-G1. Passing NQ-G1
 | 0.1 | 1 August 2026 | Converted remaining professional design questions into a bounded future specialist-team assignment and separated them from YISA and implementation responsibilities. | Proposed; not assigned |
 | 0.2 | 2 August 2026 | Aligned the work package with the confirmed vision, research stop point, Arabic-default language, identified initial team, programme-management model, specialist-owned competence criteria, non-clinical health boundary, and provisionally accepted Quality Requirements basis. | Provisionally accepted working package; formal assignment and detailed specialist review pending |
 | 0.3 | 3 August 2026 | Recorded Fadi Houli's programme-manager designation, delegated coordination of the remaining team setup and specialist workstream, and retained the separate future trainer-authorisation gate. | Programme manager designated; specialist-team mapping, assignment, and detailed review remain pending |
+| 0.4 | 16 August 2026 | Added the confirmed pilot purpose, flexible planning orientation, clarified first-programme criteria, required programme-specific scale recommendation, controlled professional-change boundary, and weekly reporting format. | General planning framework confirmed; exact programme, team assignment, training, child contact, pilot, and implementation remain unapproved |

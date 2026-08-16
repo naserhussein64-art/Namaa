@@ -6,15 +6,15 @@
 | --- | --- |
 | Project | Namaa |
 | Document status | Provisionally accepted by Namaa leadership as a working and specialist-review basis; detailed specialist, safeguarding, ethics, and data-protection review pending |
-| Version | 0.3 |
-| Responsible role | Namaa project leadership |
+| Version | 0.4 |
+| Responsible role | Naser, Namaa project leadership |
 | Technical owner | MEL Lead — not appointed |
 | Created | 1 August 2026 |
 | Provisional acceptance | Namaa project leadership, 2 August 2026 |
 | Standards review date | 1 August 2026 |
 | Illustrative examples review date | 15 August 2026 |
 | Related concept | [Project dossier](../core/Project%20dossier.md) |
-| Authoritative decision record | [Project Dossier 0.4](../core/Project%20dossier.md), DEC-010 through DEC-015 and CHG-001 |
+| Authoritative decision record | [Project Dossier 0.7](../core/Project%20dossier.md), DEC-010 through DEC-015, DEC-019 through DEC-021, CHG-001, and CHG-004 |
 | Related quality gates | [Programme Quality Framework](Programme%20quality%20framework.md) |
 | Related safeguards | [YISA Child Safeguarding Policy for Namaa](Child%20safeguarding%20policy.md) |
 | Related specialist handover | [Specialist Team Handover Tasks](Specialist%20team%20handover%20tasks.md) |
@@ -32,6 +32,20 @@ At pilot stage, MEL should answer four practical questions:
 4. Does the evidence justify continuing, adapting, pausing, stopping, or preparing a stronger test?
 
 MEL is not a mechanism for marketing claims. A small early pilot should support safe management and learning. It should not be designed or described as proof of long-term impact on children's lives.
+
+### 2.1 Confirmed pilot purpose and success logic
+
+The first pilot should test whether Namaa can deliver one clearly bounded offer safely, regularly, and with adequate quality and whether one pre-defined child-level knowledge, skill, or competence improves measurably. Participation, completion, accessibility, and satisfaction remain important process and experience evidence, but they do not alone establish success.
+
+Three dimensions must all support continuation:
+
+| Dimension | Pilot question | Boundary |
+| --- | --- | --- |
+| Delivery | Was the approved offer delivered safely, regularly, and with adequate quality? | Delivery counts alone do not establish child benefit. |
+| Child-level benefit | Did the one pre-specified primary child outcome improve measurably using an appropriate comparison of baseline and endline? | Observed change does not establish causation without a suitable design. |
+| Feasibility and continuity | Can the programme be repeated responsibly with the available people, effort, cost, and local conditions? | Low cost or volunteer effort does not compensate for weak quality or benefit. |
+
+If all three are positive, cautious continuation or expansion may be considered, not assumed. If the child outcome improves but delivery is problematic, revise and re-test on a small scale. If delivery is good but no measurable child benefit is found, do not repeat the programme unchanged. A serious or unresolved safety or safeguarding problem requires pause or stop, documented risk or incident assessment and, where indicated, a qualified independent investigation, followed by verified correction before any restart. Specialists must define the exact measures and thresholds before outcome data are examined.
 
 ## 3. Definitions and separation of functions
 
@@ -223,6 +237,8 @@ Resource analysis may include staff and volunteer time, specialist support, mate
 
 Timing must follow the programme and outcome rather than a generic calendar.
 
+The minimum planned pattern is one justified baseline before delivery and a sufficiently comparable endline for one primary child outcome. Participation, accessibility, implementation, and feedback measures are secondary or process evidence. Follow-up is optional and requires a defined retention or application hypothesis, proportionate burden, and the necessary permission.
+
 ### Before start
 
 - finalise the theory of change, MEL questions, matrix, definitions, tools, analysis plan, and claim boundaries;
@@ -287,6 +303,17 @@ Use participant codes rather than names where possible. Store any re-identificat
 
 Cross-border access between Germany, Syria, and service providers requires a separate data-protection assessment. Aggregation does not guarantee anonymity in a small cohort; reports must consider indirect identification and suppress unsafe detail.
 
+Subject to an approved legal, ethical, safeguarding, security, and programme-specific data plan, the planned operational allocation is:
+
+| Role | Planned minimum access and responsibility | Boundary |
+| --- | --- | --- |
+| Maram | Local custody of consent and assent records, contact details, attendance, and the separately stored participant-code key | This is operational custody, not a determination that she or YISA is the legal controller. Access, security, transfer, retention, and deletion rules must be approved before collection. |
+| Fadi and the specialist team | Participant codes and coded or pseudonymised measurement data where possible for professional interpretation | No routine access to contact lists, the code key, safeguarding records, or data outside the approved analysis purpose. |
+| Naser | Aggregated information needed for the management and continuation decision | No routine access to full child-level records; any exceptional need-to-know disclosure must be minimal and documented. |
+| Safeguarding roles | Separate protected safeguarding records on a strict need-to-know basis | Identifying case information does not enter routine MEL, weekly, final, public, or GitHub records. |
+
+Names, images, stories, or quotations require separate purpose-specific permission and a publication safety review. The programme must define storage, access, retention, deletion, and any cross-border transfer before processing begins.
+
 ## 13. Data quality and analysis
 
 The MEL Lead must define proportionate checks for completeness, consistency, tool administration, translation, accessibility, duplicate records, missing values, outliers, changes in instruments, and secure correction. Original and corrected values must remain traceable in the controlled system.
@@ -315,6 +342,15 @@ Evidence must lead to a recorded decision, not only a report.
 5. **Management decision:** Namaa leadership records the evidence, limitations, option, decision, conditions, owner, and next review.
 6. **Feedback to participants:** key findings and resulting changes are shared in an understandable and accessible form, subject to privacy and safety.
 
+For a later approved pilot, the routine reporting cycle is:
+
+- Maram prepares a short weekly record of sessions, participation, costs, and operational issues;
+- Fadi adds the professional assessment and any needed professional changes;
+- Naser receives one combined, concise, minimum-data summary; and
+- safety, safeguarding, data, or material budget concerns are escalated immediately and never wait for the weekly report.
+
+At pilot end, Fadi is responsible for the professional results and measurement analysis, subject to the independent quality check required in Section 13. Maram documents plan versus actual delivery, participation, and costs. The internal final report must include outcomes, limitations, deviations and changes, costs, and lessons. Safeguarding appears only as non-identifying aggregate assurance or lessons approved by the formally appointed Safeguarding Lead; small cells and case narratives are suppressed, and case records remain separate. Naser records the continue, adapt, or stop decision.
+
 ## 15. Stop, pause, adapt, continue, and scale rules
 
 ### Hard pre-start stop
@@ -333,7 +369,7 @@ Adaptation is required where evidence shows material participation or outcome di
 
 ### Limited continuation
 
-Continuation can be considered only where the safeguarding system is functioning, the full risk-benefit assessment—including resolved incidents and detection limits—is acceptable, delivery and data quality meet criteria defined before outcome data are examined, the programme is feasible for the responsible people and setting, and the outcome pattern is consistent with the theory of change alongside adequate implementation evidence. “Contribution” should be claimed only where a defined contribution analysis and plausible rival explanations have been assessed. Any conditions and uncertainties remain explicit.
+Continuation can be considered only where all three confirmed pilot dimensions support it: the safeguarding system is functioning and delivery is safe and adequate; the pre-specified primary child outcome shows the minimum evidence of benefit defined before outcome data are examined; and continuation is feasible for the responsible people, effort, cost, and setting. The full risk-benefit assessment—including resolved incidents and detection limits—must be acceptable, and delivery and data quality must meet their pre-defined criteria. “Contribution” should be claimed only where a defined contribution analysis and plausible rival explanations have been assessed. Any conditions and uncertainties remain explicit, and a positive result does not create automatic continuation or scale approval.
 
 ### Replication or scale
 
@@ -356,6 +392,8 @@ Without a suitable comparison or counterfactual strategy and adequate methods, N
 
 The OECD impact criterion asks what significant difference an intervention makes. It is not itself evidence that Namaa made that difference.
 
+Any public pilot summary requires Naser's approval, safe aggregation, no unnecessary child information, transparent limitations, and claims that do not exceed the evidence. Publication approval cannot turn an observed association into a causal or long-term impact claim.
+
 ## 17. Minimum controlled MEL package before a pilot
 
 1. programme-specific theory of change and assumptions or risk register;
@@ -372,6 +410,7 @@ The OECD impact criterion asks what significant difference an intervention makes
 ## 18. Current open matters
 
 - MEL Lead, safeguarding reviewer, data-protection role, independent ethics reviewer, and independent analysis reviewer: **Not appointed**.
+- Planned operational data and reporting allocation for Maram, Fadi, and Naser: **Recorded; it does not appoint the MEL Lead, determine legal controller roles, approve a data plan, or replace independent analysis review**.
 - Selected programme, target group, outcome, cohort, location, partner, and pilot duration: **Not selected**.
 - Indicator definitions, tools, targets, decision thresholds, and measurement schedule: **Reserved for the selected specialists and pilot design**.
 - Applicable Syrian and German research, education, child-consent, data, and ethics requirements: **Not verified for an actual operating model**.
@@ -387,3 +426,4 @@ The OECD impact criterion asks what significant difference an intervention makes
 | 0.1 | 1 August 2026 | Initial MEL framework grounded in current education, evaluation, ethical evidence, humanitarian accountability, child-rights, and disability-inclusion standards | Draft for Namaa leadership and specialist review |
 | 0.2 | 2 August 2026 | Recorded provisional leadership acceptance and aligned the long-term aspiration and Arabic-default learning-language rule with Project Dossier 0.4 while retaining strict limits on pilot and impact claims. | Provisionally accepted working and specialist-review basis; no pilot, evidence, or impact approval |
 | 0.3 | 15 August 2026 | Clarified why exact Namaa outcomes and targets depend on the selected target group and learning or support offer, and added four bounded external examples of child-level outcome and long-term follow-up measurement. | Working documentation update; the examples are not a Namaa programme selection, target, benchmark, instrument approval, or impact claim |
+| 0.4 | 16 August 2026 | Added the confirmed two-part pilot purpose, three-part success and continuation rule, minimum measurement pattern, provisional minimum-data allocation, weekly and final reporting responsibilities, and publication boundary. | General MEL planning framework confirmed; no programme-specific outcome, tool, threshold, data processing, child contact, pilot, or impact approval |

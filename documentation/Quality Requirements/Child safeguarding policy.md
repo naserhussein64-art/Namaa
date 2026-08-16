@@ -7,15 +7,17 @@
 | Organisation | Youth Initiative in Syria and Abroad (YISA) |
 | Initial programme application | Namaa |
 | Document status | Provisionally accepted by Namaa leadership as a working and specialist-review basis; not adopted by the YISA governing body |
-| Version | 0.2 |
+| Version | 0.3 |
 | Responsible role | YISA governing body |
 | Senior accountable officer | Not appointed |
 | Governing-body safeguarding oversight | Not appointed |
 | Operational owner | Safeguarding Lead — not appointed |
 | Alternate reporting role | Deputy Safeguarding Lead — not appointed |
+| Planned Namaa local safeguarding focal point | Maram — nominated by Namaa project leadership; written terms, competence assessment, training, conflict review, supervision, and operational activation pending |
+| Planned Namaa local safeguarding alternate | Raghad — nominated by Namaa project leadership; written terms, competence assessment, training, conflict review, supervision, and operational activation pending |
 | Created | 1 August 2026 |
 | Provisional acceptance | Namaa project leadership, 2 August 2026 |
-| Authoritative decision record | [Project Dossier 0.4](../core/Project%20dossier.md), especially DEC-015 and CHG-001 |
+| Authoritative decision record | [Project Dossier 0.7](../core/Project%20dossier.md), especially DEC-015, DEC-020, DEC-021, CHG-001, and CHG-004 |
 | Standards review date | 1 August 2026 |
 | Access | Public policy draft; case records and local referral details must never be stored in this public repository |
 | Current operational boundary | Namaa has no approved child-facing activity. This policy does not authorise contact with children. |
@@ -104,6 +106,14 @@ Every associated person must understand and follow this policy and the code of c
 ### 6.6 Local host and partners
 
 The local host must have named safeguarding responsibilities, workable reporting channels, competent supervision, and a verified local referral annex. Responsibilities must be written into the partnership arrangement. A private individual may contribute as a specialist, trainer, teacher, facilitator, or local contact but cannot alone replace the accountable local structure required for child-facing delivery.
+
+### 6.7 Planned Namaa local safeguarding roles
+
+Namaa project leadership has nominated Maram as the planned local safeguarding focal point and Raghad as the planned local alternate and support. If later activated after the required approvals, they will help apply the approved safeguarding system locally, ensure that concerns enter the protected route, support local prevention and referral readiness, and may require an immediate pause where safety is at risk.
+
+A concern involving Maram must bypass her through the approved alternate route; a concern involving Raghad must bypass her through the approved primary route. A concern involving both, senior leadership, or their shared operational work must use the independently approved route. Neither may assess, direct, or investigate a concern in which she is implicated or conflicted.
+
+These nominations are Namaa project-level planning decisions. They are not the formal organisation-wide YISA Safeguarding Lead or Deputy Safeguarding Lead appointments required in Section 6.1, do not establish competence or independence, and do not authorise child contact. Before activation, YISA must complete written terms, competence and conflict assessment, role-specific training, supervision, formal written appointment of the local roles and, separately, the required formal YISA safeguarding appointments, the independent conflict route, and every applicable pre-start gate.
 
 ## 7. Safer recruitment and appointment
 
@@ -332,7 +342,8 @@ The exact local annex is intentionally not completed at concept stage. It cannot
 ## 20. Current open matters
 
 - Formal adoption by the YISA governing body: **Open**.
-- Appointment and competence assessment of the Safeguarding Lead and alternate: **Open**.
+- Organisation-wide appointment and competence assessment of the YISA Safeguarding Lead and alternate: **Open**.
+- Namaa local safeguarding focal point and alternate: **Maram and Raghad nominated respectively; written terms, competence, training, conflicts, supervision, formal activation, and integration with the YISA and local-host routes remain open**.
 - Independent conflict-of-interest reporting route: **Open**.
 - Linked adult PSEAH, adult-safeguarding, and workplace-harassment framework: **Not prepared**.
 - Qualified independent safeguarding advice and investigation commissioning route: **Not secured**.
@@ -348,3 +359,4 @@ The exact local annex is intentionally not completed at concept stage. It cannot
 | --- | --- | --- | --- |
 | 0.1 | 1 August 2026 | Initial draft grounded in current international safeguarding, PSEA, child-protection, education, inclusion, and accountability standards | Draft for YISA governing-body and specialist review |
 | 0.2 | 2 August 2026 | Recorded Namaa leadership's provisional acceptance as a working and detailed specialist-review basis while preserving the need for YISA governing-body adoption, named roles, local routes, and later operational gates. | Provisionally accepted for specialist review; not adopted and no child-facing approval |
+| 0.3 | 16 August 2026 | Recorded Maram and Raghad as nominated Namaa local safeguarding focal point and alternate, with bypass and immediate-pause rules, while preserving formal YISA appointments, competence, independence, local routes, policy adoption, and every child-facing gate. | Project-level role nominations only; policy not adopted and no safeguarding, child-contact, pilot, or implementation approval |
