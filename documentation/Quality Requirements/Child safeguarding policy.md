@@ -7,7 +7,7 @@
 | Organisation | Youth Initiative in Syria and Abroad (YISA) |
 | Initial programme application | Namaa |
 | Document status | Provisionally accepted by Namaa leadership as a working and specialist-review basis; not adopted by the YISA governing body |
-| Version | 0.3 |
+| Version | 0.4 |
 | Responsible role | YISA governing body |
 | Senior accountable officer | Not appointed |
 | Governing-body safeguarding oversight | Not appointed |
@@ -19,12 +19,20 @@
 | Provisional acceptance | Namaa project leadership, 2 August 2026 |
 | Authoritative decision record | [Project Dossier 0.7](../core/Project%20dossier.md), especially DEC-015, DEC-020, DEC-021, CHG-001, and CHG-004 |
 | Standards review date | 1 August 2026 |
+| Desk-based KCS document-alignment review | 18 August 2026, against the two local 2024 English reference copies listed in Section 19 |
+| Consultation status | Desk-based working draft; cross-functional consultation, qualified independent safeguarding review, and child, caregiver, partner, and community usability review remain open |
+| Effective date | Not effective; pending formal YISA governing-body adoption |
+| Next scheduled review | To be set by the YISA governing body at adoption; the earlier review triggers in Section 16 also apply |
+| Dissemination status | Public English working draft only; controlled distribution, Arabic, child-friendly, caregiver-accessible, disability-accessible, and low-literacy versions and understanding checks are incomplete |
+| Canonical controlled copy | Not designated |
 | Access | Public policy draft; case records and local referral details must never be stored in this public repository |
 | Current operational boundary | Namaa has no approved child-facing activity. This policy does not authorise contact with children. |
 
 This is a proposed organisation-wide YISA policy drafted in the Namaa repository because Namaa is the first programme for which the safeguards are being designed. Namaa leadership has accepted it provisionally as the working basis for detailed specialist review. It becomes binding only after formal approval by YISA's competent governing body. If adopted, YISA must designate one canonical controlled copy outside any single project repository and apply it consistently across all activities involving or affecting children.
 
 The policy is informed by international standards. It does not establish certification, conformity with a standard, legal compliance, a functioning Syrian referral system, or readiness to work with children.
+
+The two Keeping Children Safe publications stored with this policy are reference sources, not instructions that automatically become YISA procedures. Their standards, checklists, workshop exercises, and examples inform this draft but do not override applicable law, this policy, or the Namaa quality gates, and do not authorise child contact, collection of disclosures, training, or implementation. Any use of a KCS exercise or template must be adapted, risk-assessed, and approved for the actual organisation, programme, participants, language, and location.
 
 ## 2. Purpose and commitment
 
@@ -58,19 +66,20 @@ This policy is limited to children. UNICEF safeguarding and IASC PSEA frameworks
 | Harm | An actual or potential negative effect on a child's physical or mental health, emotional wellbeing, safety, dignity, development, privacy, or rights. Harm may arise through an act, omission, unsafe system, or misuse of power. |
 | Physical abuse | Actual or threatened physical injury or harmful physical treatment, including corporal punishment or another unjustified use of force. |
 | Sexual exploitation | Actual or attempted misuse of a child's vulnerability, unequal power, or trust for sexual purposes, including seeking financial, social, political, or other benefit. |
-| Sexual abuse | Actual or threatened sexual physical intrusion through force, coercion, or unequal conditions. Any sexual activity with a person under 18 is prohibited for YISA-associated adults. |
+| Sexual abuse | Actual or threatened sexual physical intrusion through force, coercion, or unequal conditions. It also includes non-contact conduct such as involving a child in producing or viewing sexual images or sexual activity, sexualised communication, grooming, or encouraging sexually inappropriate behaviour. Any sexual activity with a person under 18 is prohibited for YISA-associated adults. |
 | Emotional abuse | Persistent or serious conduct that humiliates, threatens, rejects, isolates, manipulates, discriminates against, or otherwise harms a child's dignity or emotional development. |
 | Neglect | A serious or repeated failure by a person or organisation with responsibility and ability to act to meet a child's basic safety, care, supervision, access, or developmental needs within that responsibility. |
 | Exploitation | Misuse of a child's vulnerability, labour, image, data, sexuality, relationship, or dependence for another person's or organisation's advantage. |
 | Associated person | Anyone acting for, representing, delivering, advising, or otherwise connected to YISA in a role that can affect children. |
 | Survivor-centred and child-centred response | A response that prioritises safety, dignity, rights, views, accessibility, privacy, non-discrimination, and the best interests of the affected child without making support conditional on an investigation or sanction. |
 | Local referral pathway | A verified, current route to competent local protection, health, psychosocial, disability, emergency, or statutory services. It must identify eligibility, access conditions, risks, and responsible contacts. |
+| Alternate or Deputy Safeguarding Lead | The formally appointed cover and bypass role described in Sections 6.1 and 6.3. In this draft, the terms refer to the same role unless the governing body formally establishes separate offices; final appointments and controlled documents must use the approved title consistently. |
 
 ## 5. Governing principles
 
 YISA must apply the following principles:
 
-1. **Equal protection and inclusion.** Every child has an equal right to protection. Risk and barriers may be greater for children with disabilities, girls, displaced or returning children, children outside school, children with interrupted education, and children facing other forms of exclusion.
+1. **Equal protection and inclusion.** Every child has an equal right to protection. This commitment applies without discrimination, including on grounds of age, disability, ethnicity, nationality or displacement status, language, religion or belief, sex, gender, sexual orientation, family or socioeconomic status, schooling status, or culture. Risk and barriers may be greater for children with disabilities, girls, displaced or returning children, children outside school, children with interrupted education, and children facing other forms of exclusion. Differences in risk or access require additional protection, never reduced protection.
 2. **Best interests and do no harm.** Decisions must consider foreseeable benefits, risks, alternatives, and unintended effects. An activity must not proceed where material risk cannot be reduced to an acceptable and documented level.
 3. **Meaningful participation.** Children should receive understandable and accessible information and be heard in decisions that affect them, in ways appropriate to their age, communication needs, and circumstances.
 4. **Adult responsibility.** Responsibility for professional boundaries and safe conduct always rests with adults and the organisation, never with the child.
@@ -115,6 +124,24 @@ A concern involving Maram must bypass her through the approved alternate route; 
 
 These nominations are Namaa project-level planning decisions. They are not the formal organisation-wide YISA Safeguarding Lead or Deputy Safeguarding Lead appointments required in Section 6.1, do not establish competence or independence, and do not authorise child contact. Before activation, YISA must complete written terms, competence and conflict assessment, role-specific training, supervision, formal written appointment of the local roles and, separately, the required formal YISA safeguarding appointments, the independent conflict route, and every applicable pre-start gate.
 
+### 6.8 Policy development, consultation, and ownership
+
+This version is a desk-based working draft. Its publication does not imply that YISA personnel and associates, a future accountable Syrian host, children, caregivers, partners, or affected communities have jointly developed, accepted, or usability-tested it.
+
+Before initial governing-body adoption and every material revision, YISA must appoint a policy custodian and document a proportionate development and consultation process. It must involve the relevant governance, programme, safeguarding, people and recruitment, data, communications, finance, procurement, monitoring, and local or partner perspectives, with qualified legal, safeguarding, disability, or other specialist input where relevant. The record must identify the exact version reviewed, participants by role, methods and evidence used, material feedback, decisions and reasons, conflicts, unresolved matters, and the approval outcome.
+
+Children and caregivers may be consulted only through an approved, voluntary, safe, accessible, and ethical process after the applicable child-contact gate has been passed. At concept stage, YISA must use desk evidence, qualified adults, and appropriate representative or proxy input instead. Child-, caregiver-, and community-facing materials and reporting mechanisms must be usability-tested safely at the first lawful opportunity and before NQ-G3. Consultation informs the policy but does not transfer the governing body's accountability or authorise child contact.
+
+### 6.9 Functional ownership, open culture, and resources
+
+The safeguarding action plan must designate functional owners for safer recruitment and appointment; programme design, risk, delivery, and supervision; information technology, data, images, and communications; partner assessment and procurement; safeguarding resources and budgeting; and monitoring and assurance. In a small organisation, one person may hold more than one function only after competence, capacity, and conflict review. Every responsibility must still have a named owner, appropriate supervision, and a conflict substitute. The Safeguarding Lead advises and coordinates; managers and functional owners remain accountable for applying controls within their work.
+
+References in this policy to the safeguarding action plan, implementation action plan, and safeguarding action, training, monitoring, and improvement record mean one controlled master safeguarding action and improvement plan. Risk-, training-, partner-, dissemination-, monitoring-, and corrective-action schedules may be maintained as linked views or annexes, but must use the same identifiers, owners, status rules, evidence controls, escalation route, and closure authority so that parallel or conflicting plans cannot arise.
+
+Managers must actively foster an open safeguarding culture in which questions, concerns, near misses, mistakes, and disagreements can be raised and discussed without retaliation, intimidation, or reputational suppression. They must act on identified reporting barriers and must not discourage a report because it may affect a person, partnership, funder relationship, programme, or YISA's reputation.
+
+YISA and each child-relevant programme must identify adequate human and financial resources for policy implementation, safer recruitment, training, accessibility, reporting channels, local mapping and referral, specialist advice, support, investigation commissioning, monitoring, audit, and corrective action. Safeguarding costs must be visible in planning and budgets. Insufficient resources cannot justify bypassing a control; if a material control cannot be resourced, the affected activity cannot start or continue.
+
 ## 7. Safer recruitment and appointment
 
 Every role must be classified before recruitment or appointment according to its safeguarding exposure, including direct or online contact with children, opportunity for one-to-one contact, access to child data or images, authority over children, travel or transport, and influence over safeguarding decisions.
@@ -130,6 +157,14 @@ Selection must include a clear role description, identity verification, qualific
 All appointments must define scope, supervision, confidentiality, data access, reporting duties, intellectual-property arrangements, and consequences for misconduct. The code of conduct must be signed before the role begins.
 
 Visitors and one-off contractors require a proportionate safeguarding protocol even where recruitment controls do not apply. Before access they must receive a briefing or acknowledgement, have a named host, remain escorted or supervised where children are present, have no unsupervised child contact or child-data access, follow image and device restrictions, and leave the activity immediately if the host or safeguarding role requires it.
+
+### 7.1 Safeguarding through the people lifecycle
+
+Safeguarding requirements must be integrated throughout job advertising and candidate information, role descriptions, selection criteria, applications, interviews, conditional offers, appointment or contract documents, induction, probation or an equivalent supervised introductory period, supervision, performance review, renewal, material role change, suspension, and exit. Child-relevant adverts and role documents must state YISA's safeguarding commitment and the role-holder's responsibilities. Interviewers must be competent to assess safeguarding attitudes and suitability. Any offer involving child contact or access to child information, images, premises, or systems must remain conditional on completion of the approved lawful and proportionate checks.
+
+Where lawful and proportionate, YISA must obtain consent for relevant checks, ask about relevant convictions and pending disciplinary or safeguarding proceedings, verify referee identity and authority, seek recent relevant professional references, and document any justified alternative where a standard check is unavailable. Before access begins, every associated person must receive and acknowledge the adopted policy and sign the applicable code of conduct; evidence must be held in the restricted personnel record. Safeguarding conduct and suitability must be considered during supervision, review, renewal, and after a relevant concern or material role change. Suspension or exit must promptly remove child, premises, system, account, and data access and provide a controlled handover of any unresolved safeguarding duty.
+
+Visitors, donors, sponsors, media workers, photographers, interpreters, and one-off contractors with child contact or access to child data, stories, or images must receive and acknowledge the applicable rules before access; the named host must retain the controlled record. Financial or public support never creates a right to meet, message, photograph, transport, host, sponsor individually, give private gifts to, or receive private correspondence from a child. Any approved visit or interaction must have a defined purpose, role-risk assessment, supervision, and the same reporting and image controls as the programme.
 
 ## 8. Safeguarding code of conduct
 
@@ -161,6 +196,8 @@ Associated people must never:
 
 Sexual exploitation or abuse is serious misconduct. Subject to fair process and applicable law or agreement, it is grounds for immediate protective removal from child access and may lead to termination of a role or agreement and external notification. The same protective response applies to another grave breach that creates a serious risk to a child.
 
+The controlled, signed Code of Conduct required under Section 18 must operationalise this section in full. It may add stricter role-, activity-, or context-specific requirements but must not omit, contradict, or weaken a protection stated here. Every actual or suspected breach must enter the reporting route in Section 12 and be handled through protective, fair disciplinary or contractual, and learning processes as applicable.
+
 ### 8.1 Child-to-child safe participation
 
 Each child-facing programme must establish understandable, age- and development-appropriate participation rules for children. These must address respect, inclusion, bullying, discrimination, physical violence, sexualised behaviour, coercion, unwanted contact, taking or sharing images, digital messages, privacy, and how to seek help.
@@ -175,6 +212,7 @@ A documented safeguarding risk assessment is required for every programme, locat
 
 - who may be affected and whether age, gender, disability, displacement, schooling status, language, poverty, or another factor changes risk or access to help;
 - direct, remote, group, one-to-one, peer-to-peer, transport, venue, sanitation, emergency, and supervision risks;
+- participation and event risks, including timing, household or income-generating responsibilities, family or community opposition, unfamiliar or off-site locations, travel, overnight stays, and separation from ordinary caregivers;
 - sensitive content and the risk of distress, disclosure, stigma, retaliation, or exclusion;
 - recruitment, partner, volunteer, visitor, and power-imbalance risks;
 - images, stories, devices, accounts, recordings, location data, identifiers, cross-border access, automated tools, and AI;
@@ -183,6 +221,10 @@ A documented safeguarding risk assessment is required for every programme, locat
 
 Safeguarding review is required before approval, after a material change, after an incident or near miss, and when the local context changes. If the residual risk cannot be managed, YISA must redesign, pause, relocate, or stop the activity.
 
+Approved assessments must feed a controlled organisation-wide safeguarding risk register, with linked programme-, partner-, and activity-level entries, separate from case records. Each entry must record a unique identifier, context and affected child groups, exposure factors, access barriers, or risk profiles without names, identifiers, case narratives, or other case-identifying information, cause-event-consequence description, inherent likelihood and severity, existing controls, residual risk, owner, further actions and resources, deadline, review trigger and date, status, evidence, escalation or acceptance authority, and closure evidence. The register and any linked evidence must never contain safeguarding case data. Safeguarding findings must inform strategy, budgeting and fundraising, donor contact, recruitment and performance management, procurement, programme design and change control, partnerships, communications, IT and data, quality assurance, audit, and management reporting.
+
+A linked implementation action plan must record each source risk, KCS gap, or required control; the responsible owner; human and financial resources; deadline; dependencies and implementation barriers; barrier-mitigation action; success indicator; means of verification; monitoring date; status; evidence reviewed; and escalation or closure decision. Unacceptable residual risk, an overdue critical action, or an unresolved child-facing barrier must be escalated and cannot be overridden contrary to Section 17.
+
 ## 10. Digital safeguarding, communications, images, and AI
 
 Digital contact is child contact. Before use, YISA must define approved platforms, account ownership, moderation, visibility, participant identity checks where proportionate, group composition, private-message rules, escalation, recording, access, retention, and deletion. Children and caregivers must receive accessible instructions on safe use and how to seek help.
@@ -190,6 +232,8 @@ Digital contact is child contact. Before use, YISA must define approved platform
 One-to-one private communication between an associated adult and a child is prohibited unless an exceptional programme need is documented, approved, visible to an authorised second adult or organisational account, and covered by a specific risk control. Personal accounts and disappearing-message functions must not be used for child contact.
 
 Images, recordings, stories, or quotations require a defined purpose, risk review, informed caregiver permission where applicable, and age- and ability-appropriate child assent. Refusal must not affect access to the programme. Public representation must preserve dignity, avoid unnecessary identification or location detail, and be withdrawn from future YISA use where the relevant permission is validly withdrawn, subject to clearly explained practical and legal limits.
+
+Images and recordings must never show a child nude, in a state of undress, or in a sexualising, degrading, humiliating, or otherwise inappropriate pose or context. Geotagging and unnecessary metadata must be disabled or removed, and distinctive landmarks, documents, school or street signs, addresses, routines, or other details that could locate or trace a child must be avoided. Photographers, journalists, translators, interpreters, and media contractors must receive risk-appropriate checks, briefing, supervision, and secure transfer, return, retention, and deletion rules and may not privately retain or share child material.
 
 AI may assist authorised adults with draft preparation or accessibility only under human review. It must not independently interact with children, make safeguarding or referral decisions, infer sensitive traits, diagnose, score a child's future, or process identifiable or sensitive child data without a separately approved ethical, legal, safeguarding, security, and data-protection basis.
 
@@ -208,6 +252,8 @@ Before a partner can participate in child-relevant activity, YISA must assess it
 
 A concern does not by itself prove wrongdoing or require automatic termination. YISA must act according to the risk, the child's safety and rights, the available evidence, applicable law and contract, and the partner's willingness and ability to respond safely. YISA must not use partnership arrangements to transfer away its responsibility for its own people or decisions.
 
+For every selected partner or host, YISA must maintain a written partnership safeguarding schedule recording the partner's child-contact and impact classification; applicable policy and code; documented equivalence decision; named senior-accountable and operational safeguarding contacts and alternates; identified gaps; corrective actions, resources, support, and deadlines; subcontractor flow-down duties; immediate incident and near-miss notification; proportionate routine reporting on implementation and effectiveness; monitoring and audit access; data and record responsibilities; referral and case-interface boundaries; and safe continuity, suspension, or exit arrangements. Reporting must use safe aggregate or strictly need-to-know information. YISA must provide proportionate capacity support rather than rely only on contractual compliance. An unresolved critical gap blocks child-relevant work.
+
 ## 12. Reporting channels
 
 Before child-facing delivery, YISA and the local host must provide multiple reporting options that are safe, confidential, understandable, accessible to children with different communication needs, available in the relevant languages, and usable without the person complained about. At minimum, the local controlled annex must identify:
@@ -221,7 +267,28 @@ Before child-facing delivery, YISA and the local host must provide multiple repo
 
 The exact Syrian contacts, mandatory-reporting rules, safe authority routes, service availability, and response deadlines are **not verified**. They must be established for the selected location by qualified local safeguarding and legal input before any child contact. No numeric response time is stated here because applicable law, contract, risk, and the local procedure may require different deadlines. Imminent danger requires action without avoidable delay through the safest competent route.
 
+### 12.1 Local mapping requirements
+
+The controlled local mapping must identify and assess:
+
+- applicable child-protection, safeguarding, reporting, privacy, and information-sharing law and relevant age and consent rules;
+- competent statutory, administrative, emergency, and law-enforcement bodies, including actual enforcement, confidentiality, retaliation, and disclosure risks;
+- available health, psychosocial, disability, gender-based-violence, safe-housing, emergency, and child-protection services;
+- vetted NGOs, helplines, professional networks, and relevant academic or specialist resources;
+- local harmful practices and the function and safety of community, faith-based, customary, or informal mechanisms; and
+- language, literacy, disability, gender, technology, cost, transport, documentation, displacement-status, and other access barriers.
+
+Each proposed route must be checked for current availability, eligibility, accessibility, confidentiality, cost, opening times, referral method, information-sharing requirements, foreseeable risks, and an alternative route. The map must record sources, qualified local contributors, verification date, known limitations, owner, next review date, and change triggers. Qualified local legal and safeguarding input must validate it before child contact. Unverified contacts or services must never be presented as operational, and sensitive contact details must remain in the protected local annex rather than this public repository.
+
 Children and caregivers must be told what can be reported, how, what will happen next, who may receive information, the limits of confidentiality, and that good-faith reporting will not reduce access to the programme.
+
+### 12.2 Accessible information, participation permission, and reporting-barrier testing
+
+Before participation, children and caregivers must receive accessible information about each child's right to be safe; expected adult and peer conduct; how authorised personnel can be identified; available sources of advice and support; how to complain or report for themselves or another child; what will happen next; and the limits of confidentiality. Understanding must be checked without pressuring the child to disclose personal experience.
+
+For each participating child, the controlled participant record must identify, where applicable and safe, the person responsible for the child's care and an approved emergency contact, applying data minimisation. Required caregiver permission and the child's voluntary, age-, development-, and capacity-appropriate assent for programme participation must be obtained and recorded. Where caregiver involvement is unsafe, impossible, or legally inappropriate, participation requires a documented alternative approved through qualified legal and safeguarding review and must not be improvised.
+
+Before activation and during review, YISA and the local host must identify reporting barriers separately for children, caregivers, and personnel. The assessment must consider fear, shame, retaliation, dependency, power imbalance, disability, language, literacy, gender, displacement or legal status, lack of safe technology, cost, mistrust of authorities, and a concern involving a designated role or leader. Mitigations and channel tests must be documented. Before an applicable child-contact gate is passed, testing must use qualified adults, specialists, or appropriate proxies rather than children. At the first lawful opportunity and before NQ-G3, the child- and caregiver-facing materials and mechanisms must be tested safely with intended users and relevant local staff, and the resulting changes recorded.
 
 ## 13. Reporting and response procedure
 
@@ -262,6 +329,10 @@ Where a YISA- or partner-associated person is implicated, YISA must consider neu
 
 The subject of an allegation must receive fair process appropriate to the decision being made. Safety measures are not a presumption of guilt. Deliberately false or malicious reports may be addressed, but an unsubstantiated or mistaken good-faith concern is not misconduct.
 
+Alongside protective action and support for the child, YISA must assess and provide appropriate, conflict-free support and protection from retaliation to good-faith reporters, witnesses, personnel handling distressing information, and the person who is the subject of an allegation. Support must be separately managed where necessary and must not compromise child safety, confidentiality, evidence preservation, independence, or fair process.
+
+The reporting and response procedure must be cross-referenced to approved employment, volunteer, consultant, disciplinary, contractual-consequence, whistleblowing, and non-retaliation procedures. Those procedures must identify decision authority, interim protective measures, fair-process steps, possible consequences, review or appeal where applicable, records, and external duties. Safeguarding triage, child support, referral, organisational investigation, and employment or contractual determination remain distinct processes even when they interact.
+
 ### Step 7 — External reporting and coordination
 
 External notification must follow applicable law, binding funder or partner terms, and the approved local safeguarding and referral annex. Safety assessment informs protective planning and, to the extent the law permits, the method and timing of notification; it does not authorise YISA to ignore a mandatory legal report. Whether a notification may lawfully be withheld or delayed must be determined through applicable law and qualified legal advice, not organisational discretion. A discretionary referral that foreseeably creates greater harm requires a safer alternative and qualified safeguarding judgement. Where duties or risks conflict, YISA must obtain qualified legal and safeguarding advice rather than improvising.
@@ -284,11 +355,45 @@ Syrian teachers and facilitators must be trained to **recognise, respond safely,
 
 The safeguarding action plan must define proportionate role-based refresher training. Retraining and renewed competence checks are required after a material policy or local-route change, a relevant incident or lesson, a significant role or access change, or evidence that a person does not understand or apply the controls.
 
+Training evaluation must assess immediate understanding and, proportionately, later evidence of application in practice, confidence to report, additional learning needs, and unintended effects. A rise in reports after training must be assessed as a possible sign of increased awareness or trust, not automatically as deteriorating performance. Attendance or satisfaction alone does not demonstrate competence or safe practice.
+
+### 15.1 Safe safeguarding learning events
+
+Safeguarding learning events may be preparatory adult-only workshops used to develop the system or operational induction and training used after adoption. A preparatory workshop may use a clearly labelled draft policy, but it must have a pre-agreed protected escalation route for any real concern that emerges and must not involve children, be represented as operational training, or establish readiness for child contact.
+
+Every safeguarding learning event must have at least one facilitator with demonstrated working knowledge of child safeguarding and sufficient understanding of the applicable draft or adopted policy, the protected reporting or escalation route for that event, and role boundaries. Facilitators, co-facilitators, and interpreters must be briefed on confidentiality and its limits, the reporting procedure, safe handling of a disclosure, accessibility, and available support.
+
+Participants must receive an accessible learning agreement covering respectful conduct, voluntary participation in sensitive exercises, the right to step away, privacy, available support, and the duty to transfer a safeguarding concern through Section 13. A disclosure must not be explored, tested, or investigated in the group. The facilitator must move it into the protected reporting route and avoid turning a training event into case management. Facilitators, interpreters, and personnel exposed to distressing material must have proportionate supervision, workload protection, and wellbeing support.
+
+### 15.2 Dissemination, accessibility, and understanding
+
+Following adoption, the Safeguarding Lead must maintain a controlled dissemination and accessibility plan covering governing-body members, personnel, associates, visitors, partners, donors or sponsors, children, caregivers, and relevant communities. It must identify the approved version, audience, language, accessible format, channel, responsible owner, distribution date, acknowledgement or understanding check, feedback route, and withdrawal of superseded operational copies.
+
+The adopted policy and applicable code must accompany or be incorporated into relevant appointment and partnership documentation. Approved Arabic, child-friendly, caregiver-accessible, disability-accessible, and low-literacy information must be prepared and usability-tested through an authorised method. Material changes must be communicated and, where relevant, re-acknowledged. Publication in a repository alone is not evidence that the policy is understood or operational. Before adoption, every distributed copy must remain clearly labelled as a non-operational draft. After adoption but before the applicable start gate, it must be labelled as an adopted policy that does not by itself establish operational readiness or authorise child contact.
+
 ## 16. Monitoring, review, and assurance
 
 YISA must maintain a proportionate safeguarding action plan and monitor implementation without exposing case identities. Assurance should cover, at minimum, policy and code acknowledgement, role-risk classification, training, risk assessments, partner readiness, reporting-channel accessibility, response functioning, corrective actions, and unresolved barriers. If this draft is adopted, the governing body should receive a documented safeguarding report and review an updated action plan at least annually, in addition to immediate incident escalation and change-triggered review.
 
+Before initial adoption and each material revision, the policy custodian must document an organisation-wide child-contact and impact map covering programmes, people, and operations; a risk and KCS four-standard draft gap assessment; the evidence and consultation used; gaps identified; and how each material finding was addressed in the policy or transferred into the safeguarding action plan. This pre-adoption document review must distinguish requirements that are clearly addressed, missing, or unclear in the draft and must record implementation as unverified. It must not assign an operational KCS self-assessment rating. An absence of evidence must not be treated as implementation.
+
+The action plan and risk register required by Section 9 must cover policies and guidance, processes and systems, functional responsibilities, capacity building, communication, accessibility, and partner support. An overdue action that is a child-facing precondition blocks the relevant gate. Closure requires evidence that the action was completed and that the control functions, not only a statement that work was done.
+
+### 16.1 Implementation evidence, self-assessment, and audit
+
+Policy wording is not evidence that a control is implemented or effective. The Safeguarding Lead must maintain a restricted evidence index linking each requirement to its owner, implementation status, evidence location, test or verification result, reviewer, date, gap, corrective action, and next review. The formal KCS baseline must use only the KCS ratings A - in place, B - working towards, and C - not in place. A requires evidence that the measure exists, is applied, and functions. B requires evidence of active, owned, and time-bound work towards implementation where the measure is not yet fully in place. C applies where the measure is absent or there is no evidence of either implementation or active progress. "Not verified" may be recorded as an evidence limitation but must not be used as a fourth rating. At the current concept stage, no KCS conformity or operational "in place" status may be inferred.
+
+YISA must complete a documented KCS four-standard baseline self-assessment after adoption and before NQ-G3, repeat it at formal policy reviews, and integrate safeguarding into its internal audit schedule. While child-facing work is active, sufficiently independent internal assurance must occur at least annually. Reviews must test implementation and sample evidence, assign and track corrective actions, verify closure, and report unresolved barriers to the governing body. A self-assessment or internal audit is not KCS certification.
+
+Any independent or external evaluation must have a documented scope, competent and independent reviewer, conflict declaration, safe evidence access, findings, management response, and tracked corrective actions. If the governing body formally adopts the KCS three-year external-evaluation benchmark, it must record the first due date and subsequent cycle. That decision and any review do not by themselves establish certification or legal compliance.
+
+### 16.2 Incident learning and accountable reporting
+
+The Safeguarding Lead must periodically aggregate de-identified learning from incidents, near misses, unsafe practice, complaints with safeguarding implications, policy breaches, pauses, and partner reports. The review must identify root and contributing factors, recurring patterns, actions, owners, deadlines, and effectiveness checks and must update the risk register, procedures, training, supervision, partner controls, and programme design where required. Case closure and organisational learning are separate; learning must not delay protection, support, fair process, or a legal duty.
+
 A low number of reports is not proof of safety; it may indicate that reporting is unsafe, unknown, or inaccessible. Children, caregivers, personnel, and partners should be asked—through safe and ethical means—whether they understand the expected conduct and reporting options.
+
+Once YISA becomes operational, progress, performance, recurring risks, material gaps, corrective action, and lessons must be reported to the governing body and included in YISA's annual public report or equivalent accountability report only in a safe, non-identifying form. Before public release, the Safeguarding Lead and the responsible data-protection role must document a disclosure-risk review. Categories must be combined, delayed, or withheld completely where publication could expose a weakness, enable harm, prejudice a fair process, or permit direct or indirect identification; in that case, detailed accountability remains through restricted governing-body reporting. Case-level details, small-number information that could permit re-identification, sensitive locations, referral contacts, and information about a child, reporter, witness, or subject must not be published. Case counts alone are not sufficient evidence of safeguarding performance.
 
 The policy must be reviewed before first child contact, after a serious incident or material programme or legal change, and according to a cycle formally approved by the governing body. Keeping Children Safe includes regular review and an external evaluation or audit every three years in its organisational standard. This is a benchmark for an organisation seeking to demonstrate that it meets that standard, not a general legal requirement or a claim that YISA has already completed such assurance.
 
@@ -297,13 +402,18 @@ The policy must be reviewed before first child contact, after a serious incident
 No Namaa activity involving children, real child data, child observation, child consultation, images, or direct online contact may begin until the appropriate gate in the [Programme Quality Framework](Programme%20quality%20framework.md) is passed for that exact activity. A bounded design consultation or instrument check requires NQ-G0.5; programme delivery requires NQ-G3. At minimum, the following must be documented and approved:
 
 - this policy and the code of conduct have been formally adopted;
+- the policy-development and consultation record identifies the exact adopted version, open findings, and governing-body decision, and an approved dissemination and accessibility plan exists;
 - the Senior Accountable Officer, Safeguarding Lead, alternate, governing-body oversight role, conflict substitute, local focal point, and independent reporting route have been appointed;
 - access to a qualified independent safeguarding adviser and, if an organisational investigation may be needed, a competent independent investigator or commissioning route has been secured;
 - the role-risk classification, safer-recruitment checks, appointment records, induction, and supervision are complete;
+- every associated person with child-relevant access has acknowledged the adopted policy, signed the applicable code, and completed all pre-access checks and induction; any continuing probationary or introductory period has an approved supervision, access-limitation, assessment, and escalation plan;
 - a programme-, activity-, partner-, location-, digital-, and data-specific safeguarding risk assessment is approved;
-- accessible child and caregiver information and reporting routes have been tested;
+- the organisation-wide risk register, implementation action plan, safeguarding resources and budget, and pre-start KCS self-assessment are approved, and no unresolved critical gap or overdue child-facing precondition remains;
+- for NQ-G0.5, accessible child and caregiver information and reporting routes have been reviewed with qualified specialists or appropriate proxies; for NQ-G3, they have also been tested safely with intended children and caregivers after NQ-G0.5, and resulting corrections have been completed;
+- required caregiver permission, child assent, responsible-care and emergency-contact arrangements, and any legally and safeguarding-approved alternative are complete for the exact participation model;
 - the local legal, protection, health, psychosocial, disability, emergency, and referral map is current and judged workable;
 - partner duties and information-sharing arrangements are written;
+- the selected partner or host has an approved safeguarding schedule, named roles, gap and support plan, and workable assurance and incident-notification arrangements;
 - data protection, consent or assent, record access, retention, transfer, and incident arrangements are approved; and
 - Namaa project leadership, or another single gate owner formally delegated for that exact decision, has issued a documented decision for the precise programme version, people, place, and delivery method after all required sign-offs, written safeguarding clearance from the Senior Accountable Officer, and written concurrence from the Safeguarding Lead.
 
@@ -324,6 +434,18 @@ This public policy is not the entire safeguarding system. Before implementation,
 9. a safeguarding action, training, monitoring, and improvement record; and
 10. a linked PSEAH, adult-safeguarding, and workplace-harassment route.
 
+The controlled system must also contain:
+
+- a policy-development, consultation, approval, dissemination, accessibility, and version-control record;
+- an organisation-wide safeguarding risk register and time-bound implementation action plan;
+- a personnel-lifecycle safeguarding and disciplinary, contractual, whistleblowing, and non-retaliation interface procedure;
+- a KCS self-assessment, implementation-evidence index, internal-audit record, external-assurance record, and corrective-action tracker;
+- a de-identified incident, near-miss, trend, and organisational-learning record;
+- a partner-equivalence, capacity-support, subcontractor, monitoring, and assurance schedule for each selected partner; and
+- a safeguarding learning-event, interpreter, disclosure-transfer, supervision, and personnel-wellbeing protocol.
+
+Every controlled annex must identify its owner, approver, version, effective and review dates, access classification, authorised storage location, change history, and superseded-version withdrawal rule. Sensitive contacts, personnel information, case records, and identifiable incident information must remain outside the public repository.
+
 The exact local annex is intentionally not completed at concept stage. It cannot be responsibly created until a location, host, programme, responsible people, applicable rules, and real service pathways have been selected and verified.
 
 ## 19. Standards basis and status boundaries
@@ -339,6 +461,8 @@ The exact local annex is intentionally not completed at concept stage. It cannot
 | [Core Humanitarian Standard, 2024](https://www.corehumanitarianstandard.org/) | Do no harm, safe complaints, competent people, accountable partners, data responsibility, learning, and ethical resources | Voluntary reference unless incorporated. No CHS conformity or verification claim is made. |
 | [INEE Minimum Standards, 2024](https://inee.org/minimum-standards) | Safe and inclusive learning environments, suitable personnel, teacher development, assessment, monitoring, and referral awareness | Education-in-emergencies benchmark; not a legal authorisation for delivery. |
 
+The desk-based KCS document-alignment review recorded on 18 August 2026 used the local reference copies [International Child Safeguarding Standards, 2024](Keeping%20Children%20Safe/KCS-ICS-Standards-EN-2024.pdf) and [Developing child safeguarding policy and procedures: a facilitator's guide, 2024](Keeping%20Children%20Safe/KCS-Developing-CS-policy-and-procedures-EN-2024.pdf). They are source documents only. Their inclusion in the repository does not constitute an independent review, adoption of every exercise, KCS conformity, certification, legal approval, or operational readiness.
+
 ## 20. Current open matters
 
 - Formal adoption by the YISA governing body: **Open**.
@@ -352,6 +476,12 @@ The exact local annex is intentionally not completed at concept stage. It cannot
 - Partner safeguarding capacity and contractual obligations: **No partner selected**.
 - Child-friendly Arabic and accessible versions and tested reporting channels: **Not prepared**.
 - Independent assurance schedule and any funder-specific standard: **Not determined**.
+- Cross-functional policy consultation, qualified independent safeguarding review, and authorised child, caregiver, partner, and community usability testing: **Not completed**.
+- Policy dissemination, acknowledgement, accessibility, canonical-copy, and superseded-version controls: **Not prepared**.
+- Organisation-wide safeguarding risk register, fully resourced implementation action plan, and implementation-evidence index: **Not prepared**.
+- KCS baseline self-assessment, internal-audit schedule, corrective-action tracker, and governing-body decision on the three-year external-evaluation benchmark: **Not completed or determined**.
+- Linked personnel-lifecycle, disciplinary, contractual, whistleblowing, non-retaliation, and personnel-support procedures: **Not prepared**.
+- Next formal policy review date: **Not set; to be fixed at governing-body adoption**.
 
 ## 21. Change history
 
@@ -360,3 +490,4 @@ The exact local annex is intentionally not completed at concept stage. It cannot
 | 0.1 | 1 August 2026 | Initial draft grounded in current international safeguarding, PSEA, child-protection, education, inclusion, and accountability standards | Draft for YISA governing-body and specialist review |
 | 0.2 | 2 August 2026 | Recorded Namaa leadership's provisional acceptance as a working and detailed specialist-review basis while preserving the need for YISA governing-body adoption, named roles, local routes, and later operational gates. | Provisionally accepted for specialist review; not adopted and no child-facing approval |
 | 0.3 | 16 August 2026 | Recorded Maram and Raghad as nominated Namaa local safeguarding focal point and alternate, with bypass and immediate-pause rules, while preserving formal YISA appointments, competence, independence, local routes, policy adoption, and every child-facing gate. | Project-level role nominations only; policy not adopted and no safeguarding, child-contact, pilot, or implementation approval |
+| 0.4 | 18 August 2026 | Added KCS-aligned requirements for documented policy development and consultation, explicit inclusion and non-contact sexual-abuse definitions, functional and people-lifecycle ownership, safeguarding culture and resources, controlled risk and action records, media and partner controls, local mapping, participation permission and reporting-barrier testing, disciplinary interfaces and support, safe learning events, dissemination, implementation evidence, self-assessment, audit, incident learning, annual accountability reporting, and controlled annexes. Added the two local KCS 2024 reference copies without changing the policy's non-operational status. | Additive working-draft enhancement only; not adopted and no KCS conformity, certification, legal approval, child-contact, pilot, or implementation approval |
