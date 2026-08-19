@@ -6,12 +6,12 @@
 | --- | --- |
 | Project | Namaa |
 | Document status | Provisionally accepted working package; programme manager and flexible future-pilot direction recorded; formal specialist-team assignment pending |
-| Version | 0.4 |
+| Version | 0.5 |
 | Responsible role | Naser, Namaa project leadership |
 | Intended recipient | Identified initial specialist group; programme-specific competence coverage and formal role allocation pending |
 | Created | 1 August 2026 |
 | Related concept | [Project dossier](../core/Project%20dossier.md) |
-| Authoritative decision record | [Project Dossier 0.7](../core/Project%20dossier.md), DEC-009, DEC-011 through DEC-016, DEC-019 through DEC-021, CHG-001, CHG-002, and CHG-004 |
+| Authoritative decision record | [Project Dossier 0.8](../core/Project%20dossier.md), DEC-009, DEC-011 through DEC-016, DEC-019 through DEC-022, CHG-001, CHG-002, CHG-004, and CHG-005 |
 | Related quality gates | [Programme Quality Framework](Programme%20quality%20framework.md) |
 | Related safeguards | [YISA Child Safeguarding Policy for Namaa](Child%20safeguarding%20policy.md) |
 | Related evidence framework | [Monitoring, Evaluation and Learning Framework](Monitoring%20evaluation%20and%20learning%20framework.md) |
@@ -43,7 +43,7 @@ If these inputs are incomplete, the specialist team must record the gap and requ
 
 ## 4. Competence required in the team
 
-The assignment has two stages. An initial group with education and child-support experience already exists. Before relying on it for programme approval, Namaa must document its composition, responsibilities, availability, conflicts, and competence coverage and obtain any missing specialist input. After the first programme is selected, the full team composition must match that programme. Collectively, it should cover:
+The assignment has two stages. An initial group with education and child-support experience already exists. Before ST-01 begins or any output is treated as an attributable Namaa specialist product, Namaa project leadership must approve a controlled assignment record covering the group's composition, responsibilities, availability, conflicts, competence coverage, confidentiality and information access, acceptance of the assignment, and any missing specialist input. After the first programme is selected, the full team composition must be rechecked against that programme. Collectively, it should cover:
 
 - the subject matter of the programme;
 - child development, education, pedagogy, and game-based learning appropriate to the selected age;
@@ -136,7 +136,7 @@ The specialist team should return one coherent package containing at least:
 14. implementation assumptions, recommended pilot duration, session pattern, whole-programme hours and participant frame, resource needs, dependencies, contingency requirements, and rationale for material differences from the planning orientation;
 15. consolidated risk register and unresolved questions for Namaa leadership;
 16. a simple weekly implementation and professional-review format; and
-17. a signed or otherwise attributable review record identifying what each specialist approved, conditionally approved, or did not approve.
+17. a signed or otherwise attributable review record identifying what each specialist approved, returned with blocking revisions, or did not approve.
 
 ## 7. Matters not assigned solely to the specialist team
 
@@ -156,9 +156,11 @@ These dependencies must be tracked alongside the specialist work because the pro
 
 ## 8. Acceptance and completion boundary
 
-The work package is ready for Namaa review only when the required outputs are complete, internally consistent, source-traceable, versioned, context-reviewed, accessible by design, and accompanied by explicit approvals, conditions, limitations, and open questions.
+The work package is ready for Namaa review only when the required outputs are complete, internally consistent, source-traceable, versioned, context-reviewed, accessible by design, and accompanied by explicit review outcomes, blocking corrective actions, approved operating limitations, and open questions.
 
 Namaa project leadership decides whether the package passes NQ-G1. Passing NQ-G1 means only that a defined programme version may become the basis for trainer preparation and later local-readiness work. It does not authorise adult training, child participation, collection of real child data, programme delivery, public effectiveness claims, replication, or scale.
+
+NQ-G1 cannot pass while any required reviewer has withheld approval or any blocking finding remains open. A package returned for corrective revision remains unreleased until the correction is verified and Namaa project leadership records a new final gate decision.
 
 ## 9. Current assignment status
 
@@ -183,3 +185,4 @@ Namaa project leadership decides whether the package passes NQ-G1. Passing NQ-G1
 | 0.2 | 2 August 2026 | Aligned the work package with the confirmed vision, research stop point, Arabic-default language, identified initial team, programme-management model, specialist-owned competence criteria, non-clinical health boundary, and provisionally accepted Quality Requirements basis. | Provisionally accepted working package; formal assignment and detailed specialist review pending |
 | 0.3 | 3 August 2026 | Recorded Fadi Houli's programme-manager designation, delegated coordination of the remaining team setup and specialist workstream, and retained the separate future trainer-authorisation gate. | Programme manager designated; specialist-team mapping, assignment, and detailed review remain pending |
 | 0.4 | 16 August 2026 | Added the confirmed pilot purpose, flexible planning orientation, clarified first-programme criteria, required programme-specific scale recommendation, controlled professional-change boundary, and weekly reporting format. | General planning framework confirmed; exact programme, team assignment, training, child contact, pilot, and implementation remain unapproved |
+| 0.5 | 18 August 2026 | Aligned specialist review outcomes with the uniform gate rule by separating approval, blocking corrective revision, and non-approval; prohibited NQ-G1 release while a blocking finding remains open; and made the controlled team-assignment record a prerequisite for ST-01. | Gate semantics clarified; formal team assignment, specialist approval, NQ-G1, training, child contact, pilot, and implementation remain outstanding |

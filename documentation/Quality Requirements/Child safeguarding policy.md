@@ -7,17 +7,17 @@
 | Organisation | Youth Initiative in Syria and Abroad (YISA) |
 | Initial programme application | Namaa |
 | Document status | Provisionally accepted by Namaa leadership as a working and specialist-review basis; not adopted by the YISA governing body |
-| Version | 0.4 |
+| Version | 0.7 |
 | Responsible role | YISA governing body |
 | Senior accountable officer | Not appointed |
-| Governing-body safeguarding oversight | Not appointed |
-| Operational owner | Safeguarding Lead — not appointed |
+| Governing-body safeguarding oversight | Nizar — nominated by Namaa project leadership; eligibility, acceptance, competence, conflict review, substitute, and formal YISA governing-body appointment pending |
+| Operational owner | Fadi Houli — nominated as Safeguarding Lead by Namaa project leadership; competence, training, supervision, capacity, conflict review, alternate, and formal YISA governing-body appointment pending |
 | Alternate reporting role | Deputy Safeguarding Lead — not appointed |
 | Planned Namaa local safeguarding focal point | Maram — nominated by Namaa project leadership; written terms, competence assessment, training, conflict review, supervision, and operational activation pending |
 | Planned Namaa local safeguarding alternate | Raghad — nominated by Namaa project leadership; written terms, competence assessment, training, conflict review, supervision, and operational activation pending |
 | Created | 1 August 2026 |
 | Provisional acceptance | Namaa project leadership, 2 August 2026 |
-| Authoritative decision record | [Project Dossier 0.7](../core/Project%20dossier.md), especially DEC-015, DEC-020, DEC-021, CHG-001, and CHG-004 |
+| Authoritative decision record | [Project Dossier 0.11](../core/Project%20dossier.md), especially DEC-015, DEC-020, DEC-021, DEC-023 through DEC-025, CHG-001, CHG-004, and CHG-006 through CHG-008 |
 | Standards review date | 1 August 2026 |
 | Desk-based KCS document-alignment review | 18 August 2026, against the two local 2024 English reference copies listed in Section 19 |
 | Consultation status | Desk-based working draft; cross-functional consultation, qualified independent safeguarding review, and child, caregiver, partner, and community usability review remain open |
@@ -148,9 +148,9 @@ Every role must be classified before recruitment or appointment according to its
 
 | Role exposure | Examples | Minimum organisational controls |
 | --- | --- | --- |
-| Limited | No contact with children and no access to identifiable child data | Identity, competence and reference checks proportionate to the role; code and confidentiality duties where relevant |
-| Indirect | Designs content, administers systems, or can access information affecting children but has no planned contact | The limited controls plus safeguarding interview questions, role boundaries, data-access controls, induction, and supervision |
-| Direct or elevated | Direct, repeated, remote, one-to-one, unsupervised, transport, sensitive-content, or decision-making contact | All above plus enhanced references, legally available and relevant background screening, practical suitability assessment, contact rules, closer supervision, and documented approval before access |
+| Limited | No planned child contact; no access to identifiable child data or images, child-facing premises while children are present, protected child-relevant accounts or systems, transport duties, or safeguarding decisions. Ordinary office or premises access remains limited only when no child or protected child material or system is present. | Identity, role competence, relevant history, conflicts, at least one verified relevant reference or a documented lawful justified alternative, and applicable code and confidentiality terms |
+| Indirect | No planned child contact, but the role designs content, influences child-relevant decisions, accesses child-relevant premises only while children are absent under approved controls, or administers a development or test system using synthetic data without live sensitive access. | The limited controls plus safeguarding questions, at least one verified relevant reference or a documented lawful justified alternative, role boundaries, access limits, induction, and supervision |
+| Direct or elevated | Any direct, repeated, remote, one-to-one, unsupervised, transport, intimate-assistance, sensitive-content, media, or safeguarding-decision contact; access to child-facing premises while children are present; access to live identifiable safeguarding, complaint, health, image, location, or incident information; or privileged production access that could expose it. | All above plus two conflict-free reviewers, enhanced references, legally available and relevant background screening, practical suitability assessment, contact and access rules, closer supervision, and documented approval before access |
 
 Selection must include a clear role description, identity verification, qualification and experience checks, safeguarding questions, reference checks that address suitability where lawful, conflict-of-interest disclosure, and any legally permitted background check relevant to the role and jurisdiction. No single certificate or criminal-record check proves that a person is safe or suitable. Where a reliable local check is unavailable, YISA must document alternative risk controls rather than pretending that screening occurred. The role-risk classification and suitability review must be repeated when duties, child or data access, location, supervision, delivery method, or contextual risk changes materially.
 
@@ -280,6 +280,8 @@ The controlled local mapping must identify and assess:
 
 Each proposed route must be checked for current availability, eligibility, accessibility, confidentiality, cost, opening times, referral method, information-sharing requirements, foreseeable risks, and an alternative route. The map must record sources, qualified local contributors, verification date, known limitations, owner, next review date, and change triggers. Qualified local legal and safeguarding input must validate it before child contact. Unverified contacts or services must never be presented as operational, and sensitive contact details must remain in the protected local annex rather than this public repository.
 
+The location-specific mapping is an open external and local readiness work package whose trigger has not yet been reached. After the exact location and accountable licensed Syrian host are selected, a qualified Syrian lawyer, that host, and a qualified conflict-free child-protection or safeguarding specialist must jointly prepare and domain-validate the restricted annex. The lawyer validates applicable law, reporting duties, authority routes, and information-sharing limits; the host verifies actual service availability, accessibility, capacity, contacts, operating requirements, and alternatives; and the child-protection or safeguarding specialist assesses child-centred safety, referral suitability, foreseeable harm, and alternatives. Each contributor validates only their own domain. Their work does not approve the curriculum or programme, replace a legally required authority decision, authorise child contact, or pass NQ-G3. The appointed YISA Safeguarding Lead coordinates and controls the annex, and YISA retains accountability for its own people, programme, agreements, and decisions.
+
 Children and caregivers must be told what can be reported, how, what will happen next, who may receive information, the limits of confidentiality, and that good-faith reporting will not reduce access to the programme.
 
 ### 12.2 Accessible information, participation permission, and reporting-barrier testing
@@ -347,6 +349,8 @@ Safeguarding records must be accurate, dated, tamper-resistant, access-controlle
 
 Before operations begin, YISA must approve a record structure, responsible controller roles, lawful purposes and bases, access matrix, secure transfer method, breach procedure, retention and deletion rules, and rules for cross-border access. The existence of safeguarding concerns does not permit unlimited collection or sharing. Identifiable case information must not be included in board dashboards, learning reports, training examples, AI systems, or GitHub.
 
+Namaa intends to explore a digital safeguarding incident-record system under the [Safeguarding Incident Records Digitalisation Brief](Safeguarding%20incident%20records%20digitalisation%20brief.md). Fouad and Fareed are currently assigned only to technical requirements, process diagrams, architecture options, and non-executable paper or interface design using invented examples. They may build an executable prototype only after Phase 0 is formally complete and the exact requirements version is approved, and that prototype may use synthetic data only. This does not grant them case ownership, safeguarding decision authority, controller or data-protection responsibility, production approval, independent security-review status, administration rights, or access to live case data. A production system is optional and remains prohibited until the responsible entity, lawful model, hosting, access, retention, breach, security, independent review, trained users, and every applicable gate are approved and verified.
+
 ## 15. Training, supervision, and competence
 
 All associated people must receive induction before a child-relevant assignment. Training must match the role and cover professional conduct, recognising a concern, safe first response, reporting, non-retaliation, confidentiality, digital safeguards, inclusion, and the local route. Completion must be recorded and understanding checked; attendance alone is insufficient for roles carrying elevated responsibility.
@@ -402,6 +406,7 @@ The policy must be reviewed before first child contact, after a serious incident
 No Namaa activity involving children, real child data, child observation, child consultation, images, or direct online contact may begin until the appropriate gate in the [Programme Quality Framework](Programme%20quality%20framework.md) is passed for that exact activity. A bounded design consultation or instrument check requires NQ-G0.5; programme delivery requires NQ-G3. At minimum, the following must be documented and approved:
 
 - this policy and the code of conduct have been formally adopted;
+- the complete set of Section 18 operational instruments required for the exact programme, people, place, contact, data, communication, and partner scope has been adopted, populated, made accessible, and tested; any item recorded as not applicable has a documented reason and approval by the competent role, and no draft, missing, untested, or mandatory open instrument is treated as gate evidence;
 - the policy-development and consultation record identifies the exact adopted version, open findings, and governing-body decision, and an approved dissemination and accessibility plan exists;
 - the Senior Accountable Officer, Safeguarding Lead, alternate, governing-body oversight role, conflict substitute, local focal point, and independent reporting route have been appointed;
 - access to a qualified independent safeguarding adviser and, if an organisational investigation may be needed, a competent independent investigator or commissioning route has been secured;
@@ -414,7 +419,7 @@ No Namaa activity involving children, real child data, child observation, child 
 - the local legal, protection, health, psychosocial, disability, emergency, and referral map is current and judged workable;
 - partner duties and information-sharing arrangements are written;
 - the selected partner or host has an approved safeguarding schedule, named roles, gap and support plan, and workable assurance and incident-notification arrangements;
-- data protection, consent or assent, record access, retention, transfer, and incident arrangements are approved; and
+- the applicable lawful basis, privacy information, data choices, record access, retention, transfer, and incident arrangements are approved separately from programme participation permission and child assent; and
 - Namaa project leadership, or another single gate owner formally delegated for that exact decision, has issued a documented decision for the precise programme version, people, place, and delivery method after all required sign-offs, written safeguarding clearance from the Senior Accountable Officer, and written concurrence from the Safeguarding Lead.
 
 Delivery must pause if immediate safety cannot be protected, the reporting or referral pathway stops functioning, a material risk changes without review, prohibited data use occurs, required competent supervision is unavailable, or a responsible safeguarding role directs a pause. Resumption requires a documented incident and risk assessment, verified corrective action, updated local, safeguarding, data, ethics and programme controls, any required external re-review, appropriate support or information for affected people, and written approval by Namaa project leadership as the default gate owner after safeguarding clearance from the Senior Accountable Officer and concurrence from the Safeguarding Lead. A different single decision-maker may act only where the governing body has delegated that exact decision in writing. If the Safeguarding Lead does not concur, the activity remains paused; leadership may commission a new qualified independent assessment but may not simply override an unresolved child-safety barrier. The pre-designated conflict substitute provides the safeguarding clearance or acts as decision-maker, as applicable, where the normal role-holder is implicated.
@@ -423,16 +428,18 @@ Delivery must pause if immediate safety cannot be protected, the reporting or re
 
 This public policy is not the entire safeguarding system. Before implementation, YISA must create and control:
 
-1. a signed Safeguarding Code of Conduct;
+1. a signed [Namaa Safeguarding Code of Conduct](Verhaltencodex.md) — draft created, not adopted or effective;
 2. a child-to-child safe-participation and response procedure;
-3. a role-risk, recruitment, screening, visitor, and one-off-contractor procedure;
-4. a confidential reporting and response procedure with forms and access rules;
+3. a [Safer Recruitment and Personnel Screening Procedure](Safer%20recruitment%20and%20personnel%20screening%20procedure.md), coordinated with the separate visitor and one-off-contractor rules — draft created, but adoption, owners, legal review, forms, checks, restricted storage, training, and operational use remain open;
+4. a confidential [Safeguarding Reporting and Response Procedure](Safeguarding%20reporting%20and%20response%20procedure.md) with forms and access rules, with any digital-system support permitted only if later approved through the [Safeguarding Incident Records Digitalisation Brief](Safeguarding%20incident%20records%20digitalisation%20brief.md) and a formally completed exact-scope [Phase 0 Requirements Package](Safeguarding%20incident%20records%20Phase%200%20requirements%20package.md) — the procedure, brief, and Phase-0 workbook exist only as drafts, while roles, contacts, storage, local routes, testing, system decisions, and adoption remain open;
 5. a partner safeguarding standard and due-diligence tool;
-6. a digital safeguarding, communications, images, data, and AI annex;
-7. a child-friendly and accessible explanation of conduct and reporting;
-8. a local safeguarding and referral annex for each delivery setting;
-9. a safeguarding action, training, monitoring, and improvement record; and
-10. a linked PSEAH, adult-safeguarding, and workplace-harassment route.
+6. [Rules for Images, Digital Communication, and Visitors](Digital%20communications%20images%20and%20visitors%20rules.md) as part of the digital safeguarding, communications, images, data, and AI annex — draft created; all operational approvals remain open;
+7. a [Participation Permission, Child Assent, and Privacy Package](Participation%20permission%20child%20assent%20and%20privacy%20package.md) covering accessible programme information, caregiver or guardian permission, child assent, privacy, responsible care, optional media, and any triggered transport or evidence activity — controlled draft created but not populated, legally verified, translated, usability-tested, adopted, or effective;
+8. a child-friendly and accessible explanation of conduct and reporting;
+9. a local safeguarding and referral annex for each delivery setting — open external and local work package to begin only after the exact location and accountable licensed host are selected;
+10. a [Safeguarding Policy Adoption, Appointments, Training, and Testing Procedure](Safeguarding%20policy%20adoption%20appointments%20training%20and%20testing%20procedure.md) with exact-version decisions and evidence records — controlled draft created, but no policy has been adopted, no person formally appointed or activated, no competence established, and no procedure test passed;
+11. a safeguarding action, training, monitoring, and improvement record; and
+12. a linked PSEAH, adult-safeguarding, and workplace-harassment route.
 
 The controlled system must also contain:
 
@@ -466,21 +473,23 @@ The desk-based KCS document-alignment review recorded on 18 August 2026 used the
 ## 20. Current open matters
 
 - Formal adoption by the YISA governing body: **Open**.
-- Organisation-wide appointment and competence assessment of the YISA Safeguarding Lead and alternate: **Open**.
+- Organisation-wide appointment and competence assessment of the YISA Safeguarding Lead and alternate: **Fadi Houli nominated as Lead; formal governing-body appointment and every competence, training, supervision, capacity, conflict, and alternate requirement remain open**.
+- Governing-body safeguarding oversight: **Nizar nominated; eligibility, acceptance, competence, conflict review, substitute, and formal governing-body appointment remain open**.
 - Namaa local safeguarding focal point and alternate: **Maram and Raghad nominated respectively; written terms, competence, training, conflicts, supervision, formal activation, and integration with the YISA and local-host routes remain open**.
 - Independent conflict-of-interest reporting route: **Open**.
 - Linked adult PSEAH, adult-safeguarding, and workplace-harassment framework: **Not prepared**.
 - Qualified independent safeguarding advice and investigation commissioning route: **Not secured**.
 - Applicable German and Syrian reporting, screening, labour, volunteer, data, and record-retention requirements for the selected operating model: **Not verified**.
-- Local Syrian safeguarding, authority, emergency, health, psychosocial, disability, gender-based-violence, and child-protection referral routes: **Not verified**.
+- Local Syrian safeguarding, authority, emergency, health, psychosocial, disability, gender-based-violence, and child-protection referral routes: **Open external and local work package; trigger not reached because neither the exact location nor accountable licensed host has been selected. A qualified Syrian lawyer, the selected host, and a qualified conflict-free child-protection or safeguarding specialist must jointly prepare and domain-validate the restricted annex; exact contacts remain outside GitHub**.
 - Partner safeguarding capacity and contractual obligations: **No partner selected**.
 - Child-friendly Arabic and accessible versions and tested reporting channels: **Not prepared**.
 - Independent assurance schedule and any funder-specific standard: **Not determined**.
 - Cross-functional policy consultation, qualified independent safeguarding review, and authorised child, caregiver, partner, and community usability testing: **Not completed**.
 - Policy dissemination, acknowledgement, accessibility, canonical-copy, and superseded-version controls: **Not prepared**.
 - Organisation-wide safeguarding risk register, fully resourced implementation action plan, and implementation-evidence index: **Not prepared**.
+- Operational instrument status: **draft Code of Conduct, safer-recruitment and personnel-screening procedure, participation-permission, child-assent and privacy package, policy-adoption, appointment, training and testing procedure, reporting and response procedure, safeguarding incident-record digitalisation brief and Phase-0 requirements package, and image, digital-communication, and visitor rules created; none adopted, populated for a location, tested, or effective; Fouad's and Fareed's present technical assignment permits requirements and non-executable design only, while executable synthetic-data prototyping requires formal Phase-0 completion and requirements approval; the remaining Section 18 instruments are not prepared**.
 - KCS baseline self-assessment, internal-audit schedule, corrective-action tracker, and governing-body decision on the three-year external-evaluation benchmark: **Not completed or determined**.
-- Linked personnel-lifecycle, disciplinary, contractual, whistleblowing, non-retaliation, and personnel-support procedures: **Not prepared**.
+- Linked personnel-lifecycle, disciplinary, contractual, whistleblowing, non-retaliation, and personnel-support procedures: **The draft safer-recruitment and personnel-screening procedure covers selection, appointment, induction, supervision, recheck, access removal, and exit boundaries; its owner, adoption, legal review, forms, checks, restricted storage, training, and operation remain open. The separate disciplinary, contractual, whistleblowing, non-retaliation, and personnel-support interfaces are not prepared**.
 - Next formal policy review date: **Not set; to be fixed at governing-body adoption**.
 
 ## 21. Change history
@@ -491,3 +500,6 @@ The desk-based KCS document-alignment review recorded on 18 August 2026 used the
 | 0.2 | 2 August 2026 | Recorded Namaa leadership's provisional acceptance as a working and detailed specialist-review basis while preserving the need for YISA governing-body adoption, named roles, local routes, and later operational gates. | Provisionally accepted for specialist review; not adopted and no child-facing approval |
 | 0.3 | 16 August 2026 | Recorded Maram and Raghad as nominated Namaa local safeguarding focal point and alternate, with bypass and immediate-pause rules, while preserving formal YISA appointments, competence, independence, local routes, policy adoption, and every child-facing gate. | Project-level role nominations only; policy not adopted and no safeguarding, child-contact, pilot, or implementation approval |
 | 0.4 | 18 August 2026 | Added KCS-aligned requirements for documented policy development and consultation, explicit inclusion and non-contact sexual-abuse definitions, functional and people-lifecycle ownership, safeguarding culture and resources, controlled risk and action records, media and partner controls, local mapping, participation permission and reporting-barrier testing, disciplinary interfaces and support, safe learning events, dissemination, implementation evidence, self-assessment, audit, incident learning, annual accountability reporting, and controlled annexes. Added the two local KCS 2024 reference copies without changing the policy's non-operational status. | Additive working-draft enhancement only; not adopted and no KCS conformity, certification, legal approval, child-contact, pilot, or implementation approval |
+| 0.5 | 18 August 2026 | Linked the new draft Safeguarding Code of Conduct, Reporting and Response Procedure, and Rules for Images, Digital Communication, and Visitors; added an explicit pre-start requirement that every operational instrument required for the exact scope be adopted, populated, accessible, tested, and free of mandatory open items; and aligned the document-control status with the working nominations of Fadi Houli and Nizar without treating either as formally appointed. | Additive operational-document and nomination-status alignment only; no role or instrument is formally appointed, adopted, populated for a location, tested, or effective and no child-contact, data, media, visitor, pilot, or implementation approval |
+| 0.6 | 19 August 2026 | Linked the new draft safer-recruitment procedure and safeguarding incident-record digitalisation brief; aligned the role-risk tiers, premises and system boundaries, and minimum verified-reference or documented-alternative rules; treated live identifiable safeguarding or similarly sensitive child-data access and privileged production access as elevated personnel exposure; defined the later location-specific referral annex as an external and local work package involving a qualified Syrian lawyer, accountable licensed host, and qualified child-protection or safeguarding specialist; and limited Fouad's and Fareed's present technical assignment to requirements and non-executable design, with executable synthetic-data prototyping only after formal Phase-0 completion and requirements approval. | Additive preparation controls only; no procedure is adopted, no location or host is selected, no referral annex, executable prototype, or system exists, no real case data or production access is authorised, and no child-contact or implementation gate is passed |
+| 0.7 | 19 August 2026 | Linked the controlled draft participation-permission, child-assent and privacy package; the safeguarding-policy adoption, appointments, training and testing procedure; and the digital incident-record Phase-0 requirements package. Added them to the exact-scope operational-instrument set without changing their preparation-only status. | Additive document-control alignment only; no policy or instrument is adopted, no role appointed or activated, no competence or procedure test passed, no Phase 0 completed, and no child contact, real data, executable prototype, pilot, or implementation is authorised |

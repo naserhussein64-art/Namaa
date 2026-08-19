@@ -8,8 +8,8 @@
 | Namaa project leadership | Naser |
 | Programme manager | Fadi Houli |
 | Phase | Concept development and specialist preparation |
-| Current authoritative baseline | [Project Dossier 0.7](documentation/core/Project%20dossier.md) |
-| Last project-framework update | 16 August 2026 |
+| Current authoritative baseline | [Project Dossier 0.11](documentation/core/Project%20dossier.md) |
+| Last project-framework update | 19 August 2026 |
 
 ## Project brief
 
@@ -135,7 +135,13 @@ Naser owns the organisational scope and decides on:
 - the post-pilot continuation, adaptation, or stop decision;
 - public release of results.
 
-This role does not replace specialist judgement, safeguarding independence, legal or ethical review, or local authority.
+Naser also holds total-budget oversight, coordinates internal data-governance readiness, and makes the final management decision on results. This role does not make him personally the legal data controller or statutory data-protection officer and does not replace specialist judgement, safeguarding independence, legal or ethical review, local authority, or independent review of content he developed.
+
+#### Fouad - internal alternate for Namaa project leadership
+
+Fouad may act internally for Naser when Naser is absent or conflicted and for another exact project decision delegated to him. This standing project role is separate from any possible programme-specific contribution.
+
+Fouad is not a YISA governing-body member through this role and receives no general external or legal representation authority. An exact quality-gate or restart decision requires the written delegation required by the applicable framework. He may not decide or independently review a gate for content he helped develop.
 
 #### Fadi Houli - programme manager
 
@@ -146,9 +152,16 @@ Fadi coordinates:
 - training preparation;
 - specialist interfaces and document flow;
 - schedule, escalation, and professional reporting;
+- operational payment documentation, coordination, and records through the later approved route;
 - later professional interpretation of results.
 
-After a programme has been approved, Fadi may authorise bounded professional changes following the specialist input required for the affected content. He may not approve his own suitability, bypass an applicable gate, decide safeguarding cases, or make fundamental project decisions. His possible later contribution to training remains subject to separate programme-specific review and authorisation.
+Fadi is also nominated as the organisation-wide YISA Safeguarding Lead. This is not yet a formal governing-body appointment and remains subject to competence, training, supervision, capacity, conflict, and substitute-route review.
+
+After a programme has been approved, Fadi may authorise bounded professional changes following the specialist input required for the affected content. He may not approve his own suitability, trainer authorisation, payment claim, safeguarding clearance, or work requiring an independent review, and may not make fundamental project decisions. His possible later contribution to training remains subject to separate programme-specific review and authorisation.
+
+#### Nizar - nominated governing-body safeguarding oversight
+
+Nizar is nominated to provide the governing body's safeguarding oversight, challenge, and assurance connection. Eligibility, acceptance, competence, conflict review, written appointment, and a substitute remain pending. This nomination is not the Senior Accountable Officer, operational Safeguarding Lead, or independent external reporting route.
 
 #### Specialist team
 
@@ -158,7 +171,7 @@ An initial group with education and child-support experience exists. Its exact c
 
 #### Maram - planned local implementation lead and Namaa safeguarding focal point
 
-Maram is nominated to coordinate local implementation. Within an approved programme and budget, her planned responsibilities include bounded local operational changes, later local spending within approved categories and limits, local custody of consent and contact records, attendance records, weekly operational reporting, and immediate safety-pause authority.
+Maram is nominated to coordinate local implementation. Within an approved programme and budget, her planned responsibilities include bounded local operational changes, requesting or making later-authorised local expenses within approved categories and limits, providing expense evidence, local custody of participation-permission and child-assent records, contact and attendance records, weekly operational reporting, and immediate safety-pause authority, all within later-approved access and storage controls. Fadi manages the operational payment process; Naser retains total-budget and exception authority.
 
 This nomination is not yet a formal organisation-wide YISA safeguarding appointment, legal data-controller designation, current spending authority, or permission to work with children.
 
@@ -188,9 +201,11 @@ Namaa has developed provisional working frameworks for:
 
 The lifecycle uses staged reviews from concept handover through programme release, training readiness, individual facilitator authorisation, local pilot readiness, pilot evaluation, and any later replication or material change.
 
+A gate passes only after every mandatory prerequisite, required sign-off, and blocking finding for its exact scope has been verified and a final written decision has been recorded. Readiness not achieved permits only the specifically listed preparatory closure or revision work; it does not authorise the protected activity and cannot satisfy a later gate. Operating requirements define the limits of an already passed scope and are not unfinished prerequisites.
+
 Only the concept and specialist-handover basis is currently accepted. No programme, training, facilitator, local pilot, or replication gate has been passed.
 
-Before child contact, the applicable start conditions must include, at minimum:
+Before child contact, the applicable mandatory start prerequisites must include, at minimum:
 
 - an approved bounded programme;
 - trained, assessed, and authorised facilitators;
@@ -198,20 +213,20 @@ Before child contact, the applicable start conditions must include, at minimum:
 - accessible reporting and complaint routes, including a conflict bypass;
 - verified local referral and emergency routes;
 - a suitable local host, permissions, facilities, and supervision;
-- consent, child assent, and a lawful data plan;
+- caregiver or guardian participation permission and child assent, or an approved lawful child-centred alternative, plus a separate lawful privacy and data plan;
 - defined access, storage, transfer, retention, and deletion controls;
 - legal, ethical, insurance, funding, and payment readiness;
 - a written pilot-start decision for the exact programme, people, place, and method.
 
 The provisional minimum-data allocation is:
 
-- Maram locally holds consent, contact, attendance, and the separately stored participant-code key;
+- Maram locally holds participation-permission and child-assent records, contact and attendance records, and the separately stored participant-code key within later-approved access and storage controls;
 - Fadi and the specialist team use coded or pseudonymised measurement data wherever possible;
 - Naser normally receives aggregated decision information rather than the full child-level dataset;
 - safeguarding records remain separate, protected, and available only on a need-to-know basis;
 - names, photographs, and personal stories require separate purpose-specific permission and a publication-safety review.
 
-The legal data controller, lawful basis, cross-border data-transfer rules, security controls, and retention periods remain open and must be resolved before real data are collected.
+The responsible entity or entities, applicable fact-based data-accountability roles, lawful basis, cross-border data-transfer rules, security controls, and retention periods remain open and must be resolved before real data are collected.
 
 ### 10. Cost and funding direction
 
@@ -272,11 +287,17 @@ The following project foundations have been completed:
 - Naser has been recorded as Namaa project leadership;
 - Fadi Houli has been designated as programme manager for specialist development;
 - Maram and Raghad have been nominated for planned local implementation and safeguarding roles;
+- a detailed working role register has recorded Fouad as Naser's internal alternate, Fadi's operational payment role and Safeguarding Lead nomination, Nizar's governing-body safeguarding-oversight nomination, the current conflict limits, and the functions deliberately left open;
+- a draft safer-recruitment and personnel-screening procedure now translates the safeguarding principles into a proportionate role-risk, verification, interview, reference, appointment, supervision, recheck, and exit process;
+- a controlled draft participation-permission, child-assent, privacy, optional-media, responsible-care, and triggered transport or evidence-activity package has been prepared without deciding the still-open programme, legal, data, language, or retention details;
+- a controlled draft procedure now separates safeguarding-policy adoption, formal role appointment, training attendance, assessed competence, adult-only or synthetic testing, and the later Namaa activity gate;
+- the location-specific emergency and referral annex has been defined as an open external and local work package for a qualified Syrian lawyer, the later accountable licensed host, and a qualified child-protection or safeguarding specialist after location and host selection;
+- Fouad and Fareed have been assigned to requirements and paper-design preparation for a possible safeguarding incident-record system. A detailed Phase-0 workbook now covers the necessity decision, roles, data, access, provider, security, retention, verification, and transition evidence. An executable prototype may begin only after the formal Phase-0 prerequisites and requirements approval, and may then use synthetic data only; no live case access, controller authority, safeguarding case authority, independent approval, or production release results;
 - provisional programme-quality, training, safeguarding, and monitoring and evaluation frameworks have been developed;
 - a specialist-team work package for selecting and developing the first programme has been prepared;
 - a flexible future-pilot direction and broad cost orientation have been documented;
 - a possible German project-carrier model and initial shortlist have been researched and parked without outreach;
-- conditional rules for start decisions, changes, spending, data access, reporting, and post-pilot decisions have been recorded;
+- activation-dependent rules for start decisions, changes, spending, data access, reporting, and post-pilot decisions have been recorded;
 - the documentation structure and internal links have been checked.
 
 Key milestones were recorded on:
@@ -285,7 +306,9 @@ Key milestones were recorded on:
 - **2 August 2026:** the current broad research phase was closed and the vision, language, non-clinical health boundary, and provisional quality-framework basis were confirmed;
 - **3 August 2026:** Fadi Houli was designated as programme manager for specialist development;
 - **15 August 2026:** the non-binding USD 10,000 orientation and parked German project-carrier route were recorded;
-- **16 August 2026:** Naser's leadership role, the flexible future-pilot framework, planned local roles, and conditional governance controls were confirmed.
+- **16 August 2026:** Naser's leadership role, the flexible future-pilot framework, planned local roles, and activation-dependent governance controls were confirmed;
+- **18 August 2026:** one uniform gate-decision rule was confirmed, removing conditional approval as a gate outcome, and the detailed working project-role register was added.
+- **19 August 2026:** the draft personnel-screening workflow, the triggered external and local referral-mapping work package, and Fouad's and Fareed's requirements-and-design assignment for a possible incident-record system were recorded; executable synthetic-data prototyping remains conditional on formal Phase-0 completion.
 
 ### 14. What is explicitly not yet achieved or approved
 
@@ -296,6 +319,7 @@ Namaa currently has:
 - no completed specialist-team assignment and competence record;
 - no final materials, measurement tools, indicators, or thresholds;
 - no formally adopted and fully operational safeguarding system;
+- no adopted or operational personnel-screening, participation-permission, appointment, training, or procedure-testing package; no verified screening record, completed local referral annex, or approved digital safeguarding-record system;
 - no organisation-wide safeguarding appointments or independent conflict route;
 - no selected local host, implementation partner, funder, or German project carrier;
 - no verified local permissions, referral system, legal model, data readiness, or ethics route;
@@ -316,7 +340,7 @@ Fadi's next task is to document the existing specialist group:
 - acceptance of assignments;
 - missing specialist expertise.
 
-The assigned team then completes **ST-01** in the [Specialist Team Handover Tasks](documentation/Quality%20Requirements/Specialist%20team%20handover%20tasks.md) and recommends one bounded first programme. Naser then selects it, requests revision, defers it, or stops the workstream.
+Naser records the controlled team assignment after the required evidence is complete. Only then may the assigned team begin **ST-01** in the [Specialist Team Handover Tasks](documentation/Quality%20Requirements/Specialist%20team%20handover%20tasks.md) and recommend one bounded first programme. Naser then selects it, requests revision, defers it, or stops the workstream.
 
 Only after that decision should the selected programme be developed in detail and the related training, budget, partners, funding route, and local implementation conditions be prepared.
 
@@ -331,11 +355,20 @@ Only after that decision should the selected programme be developed in detail an
 ### Authoritative core
 
 - [Project dossier](documentation/core/Project%20dossier.md) - authoritative current consolidation of the concept, decisions, roles, quality principles, assumptions, risks, and next decision.
+- [Project roles and responsibilities](documentation/core/Project%20roles%20and%20responsibilities.md) - detailed working allocation of required, triggered, open, and nice-to-have roles, including conflict and activation boundaries.
 
 ### Quality requirements
 
 - [Programme quality framework](documentation/Quality%20Requirements/Programme%20quality%20framework.md) - quality domains, evidence packages, lifecycle gates, roles, change control, and claim boundaries.
 - [Child safeguarding policy](documentation/Quality%20Requirements/Child%20safeguarding%20policy.md) - provisional prevention, safer-conduct, reporting, response, partner, digital-safeguard, and local-readiness framework; not yet adopted by the YISA governing body.
+- [Verhaltencodex](documentation/Quality%20Requirements/Verhaltencodex.md) - draft signable Safeguarding Code of Conduct for all associated people; not adopted or effective.
+- [Safer recruitment and personnel screening procedure](documentation/Quality%20Requirements/Safer%20recruitment%20and%20personnel%20screening%20procedure.md) - draft role-risk, identity, competence, interview, reference, lawful background-check, appointment, supervision, recheck, and exit process; no person has passed it through this draft.
+- [Participation permission, child assent, and privacy package](documentation/Quality%20Requirements/Participation%20permission%20child%20assent%20and%20privacy%20package.md) - controlled modular draft for programme information, caregiver permission, child assent, privacy, responsible care, optional media, and triggered transport or evidence activities; not populated, adopted, or legally verified.
+- [Safeguarding policy adoption, appointments, training, and testing procedure](documentation/Quality%20Requirements/Safeguarding%20policy%20adoption%20appointments%20training%20and%20testing%20procedure.md) - draft staged process and evidence templates that keep policy adoption, appointments, assessed competence, procedure tests, and the later activity gate separate.
+- [Safeguarding reporting and response procedure](documentation/Quality%20Requirements/Safeguarding%20reporting%20and%20response%20procedure.md) - draft safety, listening, minimum-record, protected-reporting, assessment, referral, conflict-bypass, and initial-report process; no operational contacts or channels exist yet.
+- [Safeguarding incident records digitalisation brief](documentation/Quality%20Requirements/Safeguarding%20incident%20records%20digitalisation%20brief.md) - draft requirements-and-design boundary for a possible secure record system; executable synthetic-data prototyping requires formal Phase-0 completion, and no real data, production environment, or system approval exists.
+- [Safeguarding incident records Phase 0 requirements package](documentation/Quality%20Requirements/Safeguarding%20incident%20records%20Phase%200%20requirements%20package.md) - controlled decision workbook for necessity, ownership, workflow, data fields and flows, access, hosting, risks, controls, retention, verification, and any later synthetic-only prototype transition; every Phase-0 decision remains open.
+- [Rules for images, digital communication, and visitors](documentation/Quality%20Requirements/Digital%20communications%20images%20and%20visitors%20rules.md) - draft controls for image minimisation, location safety, organisational digital contact, and supervised visitor access; use of the separate permission and assent package also remains inactive pending exact-scope approval.
 - [Monitoring, evaluation and learning framework](documentation/Quality%20Requirements/Monitoring%20evaluation%20and%20learning%20framework.md) - results logic, ethical evidence, measurement, learning decisions, and impact-claim boundaries.
 - [Specialist team handover tasks](documentation/Quality%20Requirements/Specialist%20team%20handover%20tasks.md) - current work package for team assignment and recommendation of the first programme.
 
@@ -347,7 +380,7 @@ Only after that decision should the selected programme be developed in detail an
 
 ### Published snapshot
 
-- [Namaa Project Summary](output/pdf/Namaa%20Project%20Summary.pdf) - dated snapshot from 2 August 2026 based on Project Dossier 0.4. Project Dossier 0.7 controls wherever the documents differ.
+- [Namaa Project Summary](output/pdf/Namaa%20Project%20Summary.pdf) - dated snapshot from 2 August 2026 based on Project Dossier 0.4. Project Dossier 0.11 controls wherever the documents differ.
 
 ## Documentation rules
 

@@ -5,15 +5,15 @@
 | Field | Entry |
 | --- | --- |
 | Project | Namaa |
-| Document status | Provisionally accepted working and specialist-review basis; general future-pilot framework and conditional responsibilities confirmed; detailed specialist review pending |
-| Version | 0.4 |
+| Document status | Provisionally accepted working and specialist-review basis; general future-pilot framework and planned responsibilities confirmed; detailed specialist review pending |
+| Version | 0.8 |
 | Responsible role | Naser, Namaa project leadership |
 | Created | 1 August 2026 |
 | Provisional acceptance | Namaa project leadership, 2 August 2026 |
 | Standards review date | 1 August 2026 |
 | Related concept | [Project dossier](../core/Project%20dossier.md) |
-| Framework update | 16 August 2026 |
-| Authoritative decision record | [Project Dossier 0.7](../core/Project%20dossier.md), DEC-010 through DEC-016, DEC-019 through DEC-021, and CHG-001, CHG-002, and CHG-004 |
+| Framework update | 19 August 2026 |
+| Authoritative decision record | [Project Dossier 0.11](../core/Project%20dossier.md), DEC-010 through DEC-016, DEC-019 through DEC-025, and CHG-001, CHG-002, CHG-004 through CHG-008 |
 | Related safeguards | [YISA Child Safeguarding Policy for Namaa](Child%20safeguarding%20policy.md) |
 | Related learning framework | [Monitoring, Evaluation and Learning Framework](Monitoring%20evaluation%20and%20learning%20framework.md) |
 | Related specialist handover | [Specialist Team Handover Tasks](Specialist%20team%20handover%20tasks.md) |
@@ -122,7 +122,7 @@ Routine feedback, ordinary complaints, safeguarding disclosures, personnel misco
 
 The specialist team defines the programme-specific minimum competence, evidence, practical assessment, and authorisation criteria for trainers and facilitators. Namaa leadership applies and documents those criteria. Selection must be based on documented subject competence, adult-learning ability, relevant experience, contextual and language capacity, safeguarding suitability, and the defined role. No universal certificate substitutes for this assessment.
 
-Training must model the approved pedagogy, include practice and feedback, and be followed by a practical competence assessment such as teach-back or observed delivery selected by the responsible specialists. Programme-specific authorisation must identify the person, programme, version, permitted role, assessment result, conditions, and approving role. Attendance alone does not authorise delivery. Initial delivery, coaching, peer support, refresher learning, and wellbeing support must be planned; one-off training without follow-up should be avoided.
+Training must model the approved pedagogy, include practice and feedback, and be followed by a practical competence assessment such as teach-back or observed delivery selected by the responsible specialists. Programme-specific authorisation must identify the person, programme, version, permitted role, assessment result, operating requirements and limitations, review or expiry trigger, and approving role. Attendance alone does not authorise delivery. Initial delivery, coaching, peer support, refresher learning, and wellbeing support must be planned; one-off training without follow-up should be avoided.
 
 ### QD-08 — Local delivery readiness
 
@@ -156,35 +156,44 @@ Funding must support the programme's documented purpose and safeguards. Namaa mu
 
 ## 7. Programme quality gates
 
-The gates are sequential but may be repeated. Passing one gate authorises only the step stated in that gate. Naser, as Namaa project leadership, is the default single internal accountable owner for every gate unless YISA's governing body formally delegates that exact decision in writing. Required specialist, senior safeguarding accountability, Safeguarding Lead, MEL, data, ethics, and local sign-offs are evidence for the gate, not shared accountability. The Safeguarding Lead may block or pause a child-safety gate. External authority, ethics, funder, or partner approvals are mandatory evidence where applicable but do not replace YISA's internal decision record.
+The gates form a controlled lifecycle and may be repeated when their trigger arises. Their numbering does not by itself authorise an activity or require an inflexible chronology; each activity must satisfy every gate triggered for its exact scope, and a downstream decision may rely only on passed and still-current prerequisites. Passing one gate authorises only the step stated in that gate. Naser, as Namaa project leadership, is the default single internal accountable owner for every gate unless YISA's governing body formally delegates that exact decision in writing. Required specialist, senior safeguarding accountability, Safeguarding Lead, MEL, data, ethics, and local sign-offs are evidence for the gate, not shared accountability. The Safeguarding Lead may block or pause a child-safety gate. External authority, ethics, funder, or partner approvals are mandatory evidence where applicable but do not replace YISA's internal decision record.
+
+### Gate-decision and operating-requirement rule
+
+Every gate uses the same decision logic:
+
+1. A gate is **passed** only when every mandatory item of evidence, required sign-off, and blocking finding for the exact scope has been completed, verified, and recorded in a final written decision. The record must identify the decision owner, date, exact scope and version, evidence considered, authorised operating requirements and limitations, and the review or expiry trigger.
+2. If any mandatory prerequisite or blocking finding remains open, the gate is **not passed**. Any permitted preparatory closure or revision work must be specified and limited to work that does not depend on the protected activity; readiness not achieved cannot be used as a passed prerequisite for a later gate.
+3. **Operating requirements** are enforceable limits on an activity after its gate has passed, such as the authorised role, cohort, site, supervision level, method, period, or review trigger. They are not unfinished prerequisites and cannot be used to postpone proof that the control and capacity needed to meet them exist before start. A breach or change is a deviation and may require pause, corrective action, or return to an earlier gate.
+4. The terms **conditionally approved**, **conditionally authorised**, **authorised with conditions**, and **passed with conditions** must not be used for a gate outcome. If it is unclear whether a finding is blocking, it is treated as blocking until the competent reviewer resolves and records the classification. Closure records identify the responsible owner, due date where applicable, required evidence, verifier, and final gate decision.
 
 ### NQ-G0 — Concept handover readiness
 
-**Decision:** May the concept be handed to appointed specialists for programme development?
+**Decision:** May the concept handover package enter the controlled specialist-development phase?
 
 **Minimum evidence:** current project dossier; problem and evidence boundary; retained target groups and candidate domains; scope and non-scope; role boundaries; quality, safeguarding, data, AI, and claim limits; open assumptions and dependencies; and the proposed [specialist task and return package](Specialist%20team%20handover%20tasks.md).
 
 **Decision owner:** Naser, Namaa project leadership.
 
-**Possible outcomes:** proceed to specialist design; proceed with stated conditions; revise; defer; stop.
+**Possible outcomes:** proceed to the controlled specialist-development phase within the documented scope and operating requirements; readiness not achieved with specified preparatory closure only; revise; defer; stop.
 
-**Boundary:** This gate does not select a programme automatically and does not authorise training, research with children, data collection, funding claims, or delivery.
+**Boundary:** This gate accepts the concept handover basis. It does not itself appoint, assess, or authorise a specialist team. The team-composition, competence, conflict, availability, and assignment requirements in the [Specialist Team Handover Tasks](Specialist%20team%20handover%20tasks.md) remain separate prerequisites and must be completed before ST-01 begins or any team output is treated as an attributable Namaa specialist product. This gate also does not select a programme automatically or authorise training, research with children, data collection, funding claims, or delivery.
 
-**Current status:** The concept handover basis was accepted through DEC-009 and updated through CHG-001, CHG-002, and CHG-004 in [Project Dossier 0.7](../core/Project%20dossier.md). The programme-manager role and general future-pilot planning framework are recorded. The identified specialist group's formal role allocation, competence mapping, and assignment record remain pending. No later gate has been passed, and neither the manager designation nor the planning framework authorises training or a pilot.
+**Current status:** NQ-G0 was passed for the concept-handover scope through DEC-009 and subsequently updated through the controlled decisions recorded in [Project Dossier 0.11](../core/Project%20dossier.md). The programme-manager role, general future-pilot planning framework, uniform gate-decision rule, working role allocation, and current safeguarding-preparation instruments are recorded. The identified specialist group's formal role allocation, competence mapping, and assignment record remain pending; only team mapping, assignment preparation, completed blank-instrument design, and requirements or non-executable design for the possible incident-record system may presently proceed. An executable synthetic-data prototype requires formal Phase-0 completion and requirements approval under its technical brief. No later gate has been passed, and none of these preparation decisions authorises training, real data, child contact, a system, or a pilot.
 
 ### NQ-G0.5 — Bounded child participation or instrument-validation readiness
 
 **Decision:** May children participate in one precisely defined design consultation, comprehension or accessibility check, or instrument-validation activity before full pilot readiness?
 
-**Minimum evidence:** a clear need that cannot reasonably be met through adult, specialist, or fictional-data review; bounded protocol and participant frame; local accountable host; applicable authority position; child-safeguarding risk assessment and reporting or referral route; ethics-and-risk triage and any required independent review; accessible caregiver information, permission and child assent; data-minimising plan; trained personnel; distress and stop rules; support and follow-up; and written limits on use of findings.
+**Minimum evidence:** a clear need that cannot reasonably be met through adult, specialist, or fictional-data review; bounded protocol and participant frame; local accountable host; applicable authority position; child-safeguarding risk assessment and reporting or referral route; ethics-and-risk triage and any required independent review; accessible caregiver information; caregiver or guardian participation permission and child assent, or an approved lawful child-centred alternative; a separate lawful and data-minimising plan; trained personnel; distress and stop rules; support and follow-up; and written limits on use of findings.
 
 **Required sign-offs:** Senior Accountable Officer for safeguarding, Safeguarding Lead, MEL or research lead, data-protection role, relevant specialist, Syrian contextual reviewer, local accountable lead, and independent ethics reviewer where triggered.
 
 **Decision owner:** Naser, Namaa project leadership.
 
-**Possible outcomes:** authorise the exact bounded activity; authorise with conditions; use adult or non-child alternatives; defer to NQ-G3; stop.
+**Possible outcomes:** authorise the exact bounded activity after every mandatory prerequisite and blocking finding is verified; readiness not achieved with specified preparatory closure only and no child participation; for a proposed activity other than the mandatory pre-NQ-G3 child and caregiver test, replace or defer that activity through an adult or non-child alternative; stop. Replacing or deferring another activity does not satisfy or remove the mandatory pre-NQ-G3 test.
 
-**Boundary:** This optional gate does not authorise programme delivery, general child research, recruitment to a pilot, or reuse of child data. If it is not passed, direct child participation must be recorded as deferred and must not be claimed.
+**Boundary:** This intermediate gate is required before the pre-NQ-G3 child and caregiver testing mandated by the [Child Safeguarding Policy](Child%20safeguarding%20policy.md) and before any other bounded pre-pilot child participation. It does not authorise programme delivery, general child research, recruitment to a pilot, or reuse of child data. If it is not passed, direct child participation must be recorded as deferred and must not be claimed.
 
 ### NQ-G1 — Programme release
 
@@ -192,11 +201,11 @@ The gates are sequential but may be repeated. Passing one gate authorises only t
 
 **Minimum evidence:** selected target and eligibility frame; needs and complementarity analysis; theory of change; learning objectives; curriculum and source map; Arabic and Syrian contextual review; pedagogy and assessment plan; inclusion and accessibility plan; professional-boundary and referral-trigger matrix; safeguarding and ethical risk review; trainer competence requirements; controlled materials; MEL and data plan; technology rationale and non-digital fallback where relevant.
 
-**Required reviewers:** accountable subject lead, adult-learning lead, inclusion specialist, safeguarding specialist, Syrian contextual reviewer, and any domain-specific professional required by the content.
+**Required reviewer approvals/sign-offs:** accountable subject lead, adult-learning lead, inclusion specialist, safeguarding specialist, Syrian contextual reviewer, and any domain-specific professional required by the content. Each required reviewer must record approval, approval withheld pending specified blocking revisions, or non-approval. NQ-G1 cannot pass unless every required approval has been recorded and every blocking finding has been closed.
 
 **Decision owner:** Naser, on a documented specialist recommendation.
 
-**Possible outcomes:** specialist-approved; conditionally approved for specified revision work; revise; defer; stop.
+**Possible outcomes:** release the exact version as a specialist-approved programme after every mandatory review and blocking finding is verified; readiness not achieved with specified corrective revision only, with NQ-G1 not passed and the version not usable as a released programme; defer; stop.
 
 ### NQ-G2a — Trainer, training-package, and adult-cohort readiness
 
@@ -208,7 +217,7 @@ The gates are sequential but may be repeated. Passing one gate authorises only t
 
 **Decision owner:** Naser, Namaa project leadership.
 
-**Possible outcomes:** adult training authorised for the exact package, trainers, cohort, and method; authorised with pre-start conditions; revise; defer; stop.
+**Possible outcomes:** adult training authorised for the exact package, trainers, cohort, and method after every mandatory prerequisite and blocking finding is verified; readiness not achieved with specified pre-start preparation only, with NQ-G2a not passed and adult training not authorised; revise; defer; stop.
 
 **Boundary:** NQ-G2a does not authorise a trainee to deliver to children.
 
@@ -216,27 +225,27 @@ The gates are sequential but may be repeated. Passing one gate authorises only t
 
 **Decision:** Has each named teacher or facilitator demonstrated competence and suitability for a precise Namaa role and programme version?
 
-**Minimum evidence:** verified identity and appointment status; completed role-risk assessment and checks; training attendance and completion; practical teach-back or observed competence evidence; assessment result and conditions; safeguarding and professional-boundary competence; signed code; programme-specific authorisation record; initial delivery supervision, coaching, refresher, wellbeing and escalation plan; and accurate certificate wording.
+**Minimum evidence:** verified identity and appointment status; completed role-risk assessment and checks; training attendance and completion; practical teach-back or observed competence evidence; assessment result, permitted scope, operating requirements and limitations, and review or expiry trigger; safeguarding and professional-boundary competence; signed code; programme-specific authorisation record; initial delivery supervision, coaching, refresher, wellbeing and escalation plan; and accurate certificate wording.
 
 **Required sign-offs:** accountable subject lead, adult-learning lead, and Safeguarding Lead. A local supervisor must confirm availability and acceptance of the supervision role before NQ-G3.
 
 **Decision owner:** Naser, Namaa project leadership.
 
-**Possible outcomes:** authorised for a precise role, version, setting type, and period or review trigger; authorised with conditions; further development required; not authorised.
+**Possible outcomes:** authorised for a precise role, version, setting type, and period or review trigger after every mandatory prerequisite and blocking finding is verified; not yet authorised with specified further development and reassessment required; not authorised.
 
-**Boundary:** Completion or participation certificates are not state teaching qualifications and do not alone authorise child contact.
+**Boundary:** Completion or participation certificates are not state teaching qualifications and do not alone authorise child contact. A person who is not yet authorised cannot be counted as an authorised facilitator for NQ-G3.
 
 ### NQ-G3 — Local delivery and pilot readiness
 
 **Decision:** May the exact programme version be delivered by the named people, with the named host, at the named place and through the proposed delivery method?
 
-**Minimum evidence:** an NQ-G1-released programme; defined target group and programme-specific measurement plan; trained, assessed, and authorised trainers and facilitators; capable local host and signed roles; partner quality and accountability assessment; equitable decision and resource arrangements; partner support, relationship-review and corrective-action plan; required written authority positions or permissions and confirmed legal implementability; adopted and complete safeguarding arrangements, a current referral annex, and tested reporting routes; programme and location risk assessment; safe and accessible venue, transport where required, materials, and emergency arrangements; verified staff availability and supervision; caregiver and child information; documented ethics-and-risk triage for all evidence activity and any independent review triggered by the MEL framework; consent and assent process where applicable; data-management and transfer controls; tested equipment, connectivity and offline fallback; implementation schedule; secured financing and adequate resources; insurance and other required operational confirmations.
+**Minimum evidence:** an NQ-G1-released programme; defined target group and programme-specific measurement plan; trained, assessed, and authorised trainers and facilitators; capable local host and signed roles; partner quality and accountability assessment; equitable decision and resource arrangements; partner support, relationship-review and corrective-action plan; required written authority positions or permissions and confirmed legal implementability; adopted and complete safeguarding arrangements; an exact-scope index showing that every operational instrument required by Section 18 of the Child Safeguarding Policy is adopted, populated, accessible, tested, and free of mandatory open items, with any not-applicable decision reasoned and approved by the competent role; a current restricted referral annex jointly prepared and domain-validated by a qualified Syrian lawyer, the accountable licensed local host, and a qualified conflict-free child-protection or safeguarding specialist, coordinated by the appointed YISA Safeguarding Lead; tested reporting routes; programme and location risk assessment; safe and accessible venue, transport where required, materials, and emergency arrangements; verified staff availability and supervision; accessible caregiver and child information; caregiver or guardian participation permission and child assent, or an approved lawful child-centred alternative; documented ethics-and-risk triage for all evidence activity and any independent review triggered by the MEL framework; separate approved lawful-basis, privacy, data-choice, data-management, access, retention, incident, and transfer arrangements; for any safeguarding incident-record system, completed legal, safeguarding, privacy, security, access, hosting, fallback, recovery, independent-testing, trained-user, written production-approval, and applicable Namaa gate evidence; tested equipment, connectivity and offline fallback; implementation schedule; secured financing and adequate resources; insurance and other required operational confirmations.
 
 **Required sign-offs:** Senior Accountable Officer for safeguarding, Safeguarding Lead, programme specialist lead, MEL Lead, data-protection role, Syrian contextual reviewer, and local accountable lead, plus documented external approvals where applicable.
 
 **Decision owner:** Naser, Namaa project leadership, through a written decision for the exact scope.
 
-**Possible outcomes:** bounded pilot authorised after every required condition is verified; conditional readiness for specified preparatory closure, with NQ-G3 not passed and no child contact until a final written authorisation; revise; defer; stop.
+**Possible outcomes:** bounded pilot authorised after every mandatory prerequisite and blocking finding is verified; readiness not achieved with specified preparatory closure only, with NQ-G3 not passed and no child contact until a final written authorisation; revise; defer; stop.
 
 **Hard boundary:** No child contact, real child data, observation, consultation, image collection, or delivery before this gate is passed for the exact scope, except a separate activity expressly authorised through NQ-G0.5.
 
@@ -250,9 +259,9 @@ The gates are sequential but may be repeated. Passing one gate authorises only t
 
 **Decision owner:** Naser, Namaa project leadership.
 
-**Possible outcomes:** continue within the same bounded scope; adapt and re-review; pause; stop; prepare limited replication evidence; commission stronger independent evaluation.
+**Possible outcomes:** NQ-G4 passed as a completed review, with one documented decision to continue within the same bounded scope, adapt and re-review, pause, stop, close the current pilot and prepare limited replication evidence without new child activity, or commission a separately gated stronger independent evaluation; or NQ-G4 not passed because review evidence, required sign-offs, or blocking analysis findings remain incomplete.
 
-**Boundary:** A positive pilot review is not automatic approval to scale and is not proof of causal impact.
+**Boundary:** Passing NQ-G4 means that the review is complete and its decision is recorded; it does not by itself mean continuation. Only a continue decision, with every applicable NQ-G3 prerequisite still current and no blocking finding open, authorises continued activity within the unchanged scope. Adaptation, replication, or a stronger evaluation involving children or real child data requires every newly triggered gate before use. A positive pilot review is not automatic approval to scale and is not proof of causal impact. Any unresolved prerequisite for safe continuation requires pause rather than a conditional continuation decision.
 
 ### NQ-G5 — Replication or material change
 
@@ -266,7 +275,7 @@ The gates are sequential but may be repeated. Passing one gate authorises only t
 
 **Decision owner:** Naser, Namaa project leadership.
 
-**Possible outcomes:** approve the new bounded version; approve with conditions; return to an earlier gate; defer; stop.
+**Possible outcomes:** approve the new bounded version after every mandatory prerequisite and blocking finding in the affected controls is verified; readiness not achieved with specified preparatory closure only, with NQ-G5 not passed and the new or changed version not authorised for use; return to an earlier gate; defer; stop.
 
 ## 8. Responsibilities and reserved decisions
 
@@ -281,8 +290,9 @@ The gates are sequential but may be repeated. Passing one gate authorises only t
 | MEL lead | Results chain, indicators, evidence quality, analysis, learning process, claim limits | Pedagogical content decisions, data-protection authority, or independent ethics approval |
 | Data-protection role | Purpose, lawful basis, access, security, retention, transfer, incident controls | Safeguarding judgement or research ethics |
 | Syrian contextual reviewers | Language, context, feasibility, systems, referral and authority alignment | Organisational approval or a legal mandate they do not hold |
-| Maram — planned local implementation lead and Namaa safeguarding focal point | Local implementation coordination; documented local operational changes; conditional local spending within approved categories and a later limit; local consent, contact, attendance and reporting custody; immediate safety pause | Organisation-wide YISA Safeguarding Lead appointment, legal data-controller status, professional programme changes, new budget categories, gate decisions, or an independent conflict route |
+| Maram — planned local implementation lead and Namaa safeguarding focal point | Local implementation coordination; documented local operational changes; local spending only after activation within approved categories and a later limit; local custody of participation-permission and child-assent records, contact information, attendance and reporting records within later-approved access and storage controls; immediate safety pause | Organisation-wide YISA Safeguarding Lead appointment, legal data-controller status, professional programme changes, new budget categories, gate decisions, or an independent conflict route |
 | Raghad — planned local implementation support and Namaa safeguarding alternate | Local delivery support, alternate local safeguarding route, and immediate safety pause | An independent route where both local role-holders are implicated, formal YISA Deputy Safeguarding Lead appointment, investigation, or gate decisions |
+| Fouad and Fareed — incident-record technical preparation | Current requirements, process diagrams, architecture options, and non-executable design; executable synthetic-data prototyping only after formal Phase-0 completion and approval of the exact requirements version | Prototype transition, case ownership, controller or data-protection authority, safeguarding judgement, live-data access, production administration, independent security review, or production release |
 | Local host and lead | Local implementation, people, venue, supervision, reporting and referral execution | YISA's accountability for its own programme and personnel |
 | Teachers and facilitators | Delivery of the approved version, safe first response, documentation, feedback, coaching | Diagnosis, treatment, investigation, case management, or uncontrolled content changes |
 | Children and caregivers | Rights, informed choices, accessible feedback, complaints, and meaningful views | Responsibility for programme safety or adult conduct |
@@ -293,7 +303,7 @@ Namaa should keep the system proportionate through six controlled packages rathe
 
 1. **Quality scope and standards register:** applicable references, editions, status boundaries, owners, review dates, and any binding contractual requirements.
 2. **Programme design and release dossier:** the evidence required for NQ-G1, including specialist approvals and controlled materials.
-3. **People and competence files:** roles, selection, checks, appointments, training, assessments, authorisations, supervision, and conditions.
+3. **People and competence files:** roles, selection, checks, appointments, training, assessments, authorisations, supervision, operating requirements, limitations, and review triggers.
 4. **Safeguarding, complaints, ethics, and data pack:** policies, risk assessments, routes, local annexes, decisions, access rules, and assurance records.
 5. **Local delivery-readiness dossier:** host and partner quality assessment, equitable roles and resources, permissions, site, personnel, referral, technology, data, resources, schedule, insurance, relationship review, corrective-action arrangements, and gate decision.
 6. **MEL and change record:** theory of change, indicator definitions, tools, analysis plan, delivery and outcome data, deviations, learning, decisions, and version changes.
@@ -302,7 +312,7 @@ Identifiable child, personnel, safeguarding, complaint, health, disability, or o
 
 ## 10. Deviations, corrective action, and change control
 
-A deviation is any departure from an approved programme version, role, procedure, condition, or gate. The person who identifies it must protect immediate safety, record the minimum necessary facts, and notify the responsible lead. The responsible roles must determine whether to correct immediately, adapt under controlled authority, pause, escalate as a safeguarding or data incident, return to an earlier gate, or stop.
+A deviation is any departure from an approved programme version, role, procedure, operating requirement, limitation, or gate. The person who identifies it must protect immediate safety, record the minimum necessary facts, and notify the responsible lead. The responsible roles must determine whether to correct immediately, adapt under controlled authority, pause, escalate as a safeguarding or data incident, return to an earlier gate, or stop.
 
 Corrective action must identify the issue, cause where reasonably ascertainable, affected people and versions, immediate containment, responsible owner, required action, completion evidence, and whether effectiveness must be checked. A document update alone is not evidence that a corrective action worked.
 
@@ -322,9 +332,9 @@ Every material change must be documented. No one may approve their own suitabili
 
 ## 11. Quality monitoring and management review
 
-Quality monitoring should be light enough to operate reliably but sufficient to detect unsafe, inaccessible, ineffective, or uncontrolled delivery. It should review programme status, gate conditions, participation and attrition, fidelity, competence and supervision, accommodations, feedback and complaints, incidents and near misses, data quality and breaches, resources and continuity, deviations, corrective actions, and unresolved dependencies.
+Quality monitoring should be light enough to operate reliably but sufficient to detect unsafe, inaccessible, ineffective, or uncontrolled delivery. It should review programme status, gate prerequisites and operating requirements, participation and attrition, fidelity, competence and supervision, accommodations, feedback and complaints, incidents and near misses, data quality and breaches, resources and continuity, deviations, corrective actions, and unresolved dependencies.
 
-Leadership review must result in documented actions rather than a dashboard alone. The review should record what evidence was considered, limitations, the decision, responsible owner, conditions, and next review trigger. Serious safeguarding or safety issues are escalated immediately and never wait for a routine review meeting.
+Leadership review must result in documented actions rather than a dashboard alone. The review should record what evidence was considered, limitations, the decision, responsible owner, authorised operating requirements, open blocking findings, and next review trigger. Serious safeguarding or safety issues are escalated immediately and never wait for a routine review meeting.
 
 For a later approved pilot, Maram prepares a short weekly record of sessions, participation, costs, and operational issues; Fadi adds the professional assessment and any needed professional change; and Naser receives the combined concise summary. Serious safety, safeguarding, data, or material budget issues are escalated immediately. Routine reports must not contain unnecessary child or safeguarding case information.
 
@@ -367,6 +377,8 @@ Namaa must not claim that:
 - General pilot purpose and indicative scale: **Confirmed as a flexible planning direction; not a programme design, budget baseline, or pilot approval**.
 - Planned future-pilot responsibilities for Naser, Fadi, Maram, and Raghad: **Recorded; programme-specific competence, formal safeguarding appointments and routes, legal data roles, and operational activation remain pending**.
 - Local host, setting, permissions, referral capacity, and delivery conditions: **Not verified**.
+- Location-specific referral annex: **Open external and local work package; trigger not reached. It begins after exact location and accountable licensed-host selection and requires the qualified Syrian lawyer, host, and qualified conflict-free child-protection or safeguarding specialist described in the safeguarding policy**.
+- Safeguarding incident-record digitalisation: **Fouad and Fareed assigned presently to requirements and non-executable design only; executable synthetic-data prototyping requires formal Phase-0 completion and requirements approval. System necessity, responsible entity, hosting, access, independent privacy and security review, production roles, real-data use, and release remain open**.
 - Binding funder or partner quality requirements: **No agreement selected**.
 - Full clause-level assessment or certification against ISO 21001:2025: **Not performed and not required for the initial pilot**.
 - Child, caregiver, and local stakeholder participation in programme design: **Not started; subject to the safeguarding and ethical gates**.
@@ -378,4 +390,8 @@ Namaa must not claim that:
 | 0.1 | 1 August 2026 | Initial programme quality framework linked to current international education, humanitarian accountability, safeguarding, inclusion, and evaluation standards | Draft for Namaa leadership and specialist review |
 | 0.2 | 2 August 2026 | Recorded provisional leadership acceptance and aligned the need boundary, Arabic-default language, non-clinical health scope, specialist-owned competence criteria, programme-management role, and current handover status with Project Dossier 0.4. | Provisionally accepted working and specialist-review basis; no programme, training, pilot, or implementation approval |
 | 0.3 | 3 August 2026 | Aligned NQ-G0 and the open-matters register with the programme-manager designation and the continued separation of manager designation from trainer authorisation. | Programme manager designated; no later gate, training, pilot, or implementation approval |
-| 0.4 | 16 August 2026 | Added the confirmed flexible future-pilot direction, named leadership and conditional local roles, complete start conditions, domain-based change authority, safety-pause authority, and weekly reporting responsibilities. | General planning framework confirmed; no programme, budget, formal safeguarding appointment, training, child contact, pilot, or implementation approval |
+| 0.4 | 16 August 2026 | Added the confirmed flexible future-pilot direction, named leadership and planned local roles, complete mandatory start prerequisites, domain-based change authority, safety-pause authority, and weekly reporting responsibilities. | General planning framework confirmed; no programme, budget, formal safeguarding appointment, training, child contact, pilot, or implementation approval |
+| 0.5 | 18 August 2026 | Established one gate-decision rule: an open mandatory prerequisite or blocking finding means the gate is not passed; preparatory closure does not authorise the protected activity or satisfy a later gate; operating requirements define only the limits of an already passed scope. Aligned NQ-G0 through NQ-G5 and related evidence terminology. | Gate semantics clarified at Namaa leadership request; no later gate, programme, training, child contact, pilot, or implementation approval |
+| 0.6 | 18 August 2026 | Linked NQ-G3 explicitly to the complete exact-scope operational-instrument set required by Section 18 of the Child Safeguarding Policy, including adoption, population, accessibility, testing, not-applicable decisions, and closure of mandatory open items. | Safeguarding implementation evidence strengthened; the three newly created instruments remain drafts and no later gate, child contact, data collection, media activity, visit, pilot, or implementation is authorised |
+| 0.7 | 19 August 2026 | Added the exact external and local domain-validation evidence required for the future location-specific referral annex and the separate legal, safeguarding, privacy, security, access, recovery, independent-testing, and production evidence required if a digital safeguarding incident-record system is proposed; limited Fouad's and Fareed's present work to requirements and non-executable design, with executable synthetic-data prototyping only after formal Phase-0 completion and requirements approval. | Preparation and gate evidence clarified; no executable prototype, route, system, live data, production access, later gate, child contact, pilot, or implementation is authorised |
+| 0.8 | 19 August 2026 | Linked the new controlled participation-permission, child-assent and privacy package, adoption, appointment, training and testing procedure, and incident-record Phase-0 workbook through the safeguarding system; separated programme participation permission and child assent from lawful privacy and data arrangements; and clarified that production approval does not replace the single applicable Namaa gate. | Draft preparation and gate terminology aligned only; no instrument is adopted, populated, tested, or effective and no role, child contact, real data, production system, pilot, or implementation is authorised |
